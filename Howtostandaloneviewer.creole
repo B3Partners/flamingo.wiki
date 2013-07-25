@@ -18,5 +18,6 @@ A viewer standalone (with no server functionality and no application server) wit
 
 
 === Example
-* [http://flamingo.b3p.nl/flamingo_standalone/]
+* http://flamingo.b3p.nl/flamingo_standalone/
+
 You can switch to flamingo/openlayers if you append ?mode=flamingo or ?mode=openlayers to the url. Mapsize is made smaller (60%/60%) to prove the map can be rendered to a smaller div.
