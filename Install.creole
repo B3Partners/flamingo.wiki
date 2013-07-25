@@ -1,14 +1,15 @@
 = Short manual for installing Flamingo4 =
 
 == 0. Download Flamingo ==
-Download the version of Flamingo of your choice. If you're uncertain which version suits you, we recommend using the stable version. This version is tested en considered usable for the public. The releases can be found here: [[Release]] 
-Older versions can be found here: [[http://svn.flamingo-mc.org/trac/wiki/Download | Archive]]. 
+Download the version of Flamingo of your choice. If you're uncertain which version suits you, we recommend using the stable version. This version is tested en considered usable for the public. The releases can be found here: [[https://github.com/flamingo-geocms/flamingo/releases | Release]] 
+
+(Older versions can be found here: [[http://svn.flamingo-mc.org/trac/wiki/Download | Archive]]. )
 The download contains:
 * 2 .war-files
  ** viewer-admin.war: The administrative application. 
  ** viewer.war: The viewer application
 
-**When the version of Flamingo is 4.3 or later, only 2 war files are needed**
+**When the version of Flamingo is 4.3 or later, only 2 war files are needed. The following is not needed any more.**
 
 * Deps: dependencies needed for running the applications
 * Database: directory with sql scripts for creating a new database. For updating an existing database, please get you update script [[wiki/updatescripts | here]].
