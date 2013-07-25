@@ -71,7 +71,7 @@ For more details see:
 
 
 **For Postgres**
-`<Resource 
+<pre><Resource 
 	name="jdbc/geo_viewer"
 	auth="Container"
 	type="javax.sql.DataSource"
@@ -83,7 +83,7 @@ For more details see:
 	validationQuery="select 1"
 	timeBetweenEvictionRunsMillis="30000"
 	minEvictableIdleTimeMillis="5000"
-/>`
+/></pre>
 
 **For Oracle**
 `<Resource 
