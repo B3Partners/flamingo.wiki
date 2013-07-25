@@ -132,20 +132,12 @@ For more details see:
  />
 }}}
 
-(For details see [[wiki/InstallTomcat]])
-
 == 4. Deploy applications ==
 1. Copy the 2 *.war files (viewer.war and viewer-admin.war) to the tomcat webapps directory
-
-(Also see [[wiki/DoDeploy]] for more info.)
 
 == 5. Test application == 
 1. Open a webbrowser and go to the page: http://<tomcathost>:<tomcatport>/viewer-admin
 
-2. A login page is shown. If flamingo 4.3 or later is installed the default password is 'flamingo' and the username 'admin'. '''DON'T FORGET TO CHANGE!'''. When using a earlier version of Flamingo you have created the password in one of the steps mentioned earlier.
+2. A login page is shown. If flamingo 4.3 or later is installed the default password is 'flamingo' and the username 'admin'. **DON'T FORGET TO CHANGE** When using a earlier version of Flamingo you have created the password in one of the steps mentioned earlier.
 
-3. If you can't login, properly something is wrong... :) Check the log file 'geo-viewer-admin.log' in the <catalina-base>/log directory.
-
-
-== Extra ==
-See [[wiki/ConfigFiles]] for extra(optional) settings.
+3. If you can't login, properly something is wrong... Check the log file 'geo-viewer-admin.log' in the <catalina-base>/log directory.
