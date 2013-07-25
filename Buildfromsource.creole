@@ -42,6 +42,6 @@ The following is optional. If you want to receive emails when services added in 
     </Server>
 }}}
 
-See the !JavaMail spec appendix A for additional attributes you can use to configure the !JavaMail resource.
+See the JavaMail spec appendix A for additional attributes you can use to configure the !JavaMail resource.
 
 3. Customize the context parameters of the `viewer-admin` webapp to change the from address, subject and checking frequency. For Tomcat you can edit these in the `<Context>` element which is stored in the Tomcat `conf/` directory (using default settings in `conf/Catalina/localhost/viewer-admin.xml`) which are not overwritten when a new WAR is deployed (but are removed when you undeploy the web application!).
