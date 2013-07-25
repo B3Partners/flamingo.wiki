@@ -13,5 +13,5 @@ Here are some useful links:
 
 === Future development ===
 
-*[[Roadmap]]
+*[[Roadmap | http://github.com/flamingo-geocms/flamingo/issues/milestones]]
 *[[Proposals]]
