@@ -1,8 +1,8 @@
-== Introduction
+=== Introduction
 
 A viewer standalone (with no server functionality and no application server) with flamingo is possible. It is designed with this in mind, and here you find how you can do it and look at an example.
 
-== Howto
+=== Howto
 * Get the viewer and viewer-admin up and running
 * Configure the application as needed (without the server-dependent components!)
 * Save the html to a folder (for now, let's call it ''flamingo_standalone'')
@@ -17,6 +17,6 @@ A viewer standalone (with no server functionality and no application server) wit
 * Rename the .htm file in ''flamingo_standalone'' and correct all references to the files so they can be found.
 
 
-== Example
+=== Example
 * [http://flamingo.b3p.nl/flamingo_standalone/]
 You can switch to flamingo/openlayers if you append ?mode=flamingo or ?mode=openlayers to the url. Mapsize is made smaller (60%/60%) to prove the map can be rendered to a smaller div.
