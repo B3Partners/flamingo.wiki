@@ -30,4 +30,4 @@
         /> 
 }}}
 
-**Make sure to add the `<Resource>` element as child of the already existing `<GlobalNamingResources>` element.**
+//Make sure to add the `<Resource>` element as child of the already existing `<GlobalNamingResources>` element.//
