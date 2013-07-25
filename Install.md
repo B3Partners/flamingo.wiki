@@ -71,20 +71,19 @@ For more details see:
 
 
 **For Postgres**
-<pre><code>
-<Resource 
-	name="jdbc/geo_viewer"
-	auth="Container"
-	type="javax.sql.DataSource"
-	username="flamingo4"
-	password="secret"
-	driverClassName="org.postgresql.Driver"
-	url="jdbc:postgresql://localhost:5432/flamingo4"
-	maxActive="40"
-	validationQuery="select 1"
-	timeBetweenEvictionRunsMillis="30000"
-	minEvictableIdleTimeMillis="5000"
-/>
+`<Resource 
+    name="jdbc/geo_viewer"
+    auth="Container"
+    type="javax.sql.DataSource"
+    username="flamingo4"
+    password="secret"
+    driverClassName="org.postgresql.Driver"
+    url="jdbc:postgresql://localhost:5432/flamingo4"
+    maxActive="40"
+    validationQuery="select 1"
+    timeBetweenEvictionRunsMillis="30000"
+    minEvictableIdleTimeMillis="5000"
+    />
 </code></pre>
 
 **For Oracle**
