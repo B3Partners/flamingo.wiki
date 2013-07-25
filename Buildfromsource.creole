@@ -12,7 +12,7 @@ When the git repo is cloned. Go to the created directory and run:
 
 === Running ===
 
-Before you can deploy these WARs in a Tomcat server, setup the database as explained on [[UsePostgreSQL]]. Also copy the [source:/java/libs/JavaMail/mail.jar mail.jar binary] to the Tomcat libs directory.
+Before you can deploy these WARs in a Tomcat server, setup the database as explained on [[UsePostgreSQL]]. Also copy the java mail binary to the Tomcat libs directory. It can be found at: https://java.net/projects/javamail/pages/Home
 
 Refer to the `META-INF/context.xml` file in the WAR and the Tomcat documentation for further configuration information such as additional authentication methods.
 
