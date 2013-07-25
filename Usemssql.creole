@@ -6,8 +6,11 @@ Follow the following steps to set up Flamingo4 using MS SQL server
 
 3. Run the following scripts (with the created user):
 [[create objects | http://svn.flamingo-mc.org/trac/attachment/wiki/UseMSSQL/01_flamingo_mssql_create_objects.zip]]
-[[Data | http://svn.flamingo-mc.org/trac/attachment/wiki/UseMSSQL/01_flamingo_mssql_data.zip]]
-[[Constraints | http://svn.flamingo-mc.org/trac/attachment/wiki/UseMSSQL/01_flamingo_mssql_create_constraints.zip]]
+
+[[Data | http://svn.flamingo-mc.org/trac/attachment/wiki/UseMSSQL/02_flamingo_mssql_data.zip]]
+
+[[Constraints | http://svn.flamingo-mc.org/trac/attachment/wiki/UseMSSQL/03_flamingo_mssql_create_constraints.zip]]
+
 
 == Tomcat ==
 4. Make sure you copy the sqljdbc4.jar to the <!TomcatDir>/lib dir
