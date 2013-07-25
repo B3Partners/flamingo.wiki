@@ -1,6 +1,6 @@
 = Short manual for installing Flamingo4 =
 
-== 0. Download Flamingo ==
+=== 0. Download Flamingo ===
 Download the version of Flamingo of your choice. If you're uncertain which version suits you, we recommend using the stable version. This version is tested en considered usable for the public. The releases can be found here: [[Releases|http://github.com/flamingo-geocms/flamingo/releases]]
 
 (Older versions can be found here: [[http://svn.flamingo-mc.org/trac/wiki/Download|Archive]]. )
@@ -15,7 +15,7 @@ The release contains:
 * Deps: dependencies needed for running the applications
 * Database: directory with sql scripts for creating a new database. For updating an existing database, please see [[Update]]
 
-== 1. Install Java,Tomcat and a database ==
+=== 1. Install Java,Tomcat and a database ===
 Install:
 * Java (JDK 1.6 or newer)
 * Tomcat (6 or newer)
@@ -24,7 +24,7 @@ Install:
  ** Oracle (10g or newer)
  ** MSSQL (2000 or higher)
 
-== 2. Create Database and insert data ==
+=== 2. Create Database and insert data ===
 This section is divided by the different options of the supported databases.
 In the packaged zip, there is a directory called "database", which contains scripts for each supported database.
 
@@ -70,7 +70,7 @@ For more details see:
 * For postgres: [[UsePostgreSQL]]
 * For MS SQL server: [[UseMSSQL]]
 
-== 3. Prepare Tomcat == 
+=== 3. Prepare Tomcat === 
 
 1. In the 'unzipped download' you'll find 2 .jar files in: debs/lib/ Copy both files to the tomcat 'lib' folder (for example: /usr/share/tomcat6/lib/)
 
@@ -132,10 +132,10 @@ For more details see:
  />
 }}}
 
-== 4. Deploy applications ==
+=== 4. Deploy applications ===
 1. Copy the 2 *.war files (viewer.war and viewer-admin.war) to the tomcat webapps directory
 
-== 5. Test application == 
+=== 5. Test application == =
 1. Open a webbrowser and go to the page: http://<tomcathost>:<tomcatport>/viewer-admin
 
 2. A login page is shown. If flamingo 4.3 or later is installed the default password is 'flamingo' and the username 'admin'. **DON'T FORGET TO CHANGE** When using a earlier version of Flamingo you have created the password in one of the steps mentioned earlier.
