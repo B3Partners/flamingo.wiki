@@ -10,7 +10,7 @@ The release contains:
  ** viewer-admin.war: The administrative application. 
  ** viewer.war: The viewer application
 
-**When the version of Flamingo is 4.3 or later, only 2 war files are needed. The following is not needed any more.**
+**When the version of Flamingo is 4.3 or later, only 2 war files are needed. The following is not used any more.**
 
 * Deps: dependencies needed for running the applications
 * Database: directory with sql scripts for creating a new database. For updating an existing database, please see [[Update]]
