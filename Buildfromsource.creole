@@ -1,16 +1,16 @@
 Before building from source you must install a commandline git client and Apache Maven
 
-== Getting the code ==
+=== Getting the code ===
 
 Getting the code is easily done by the following command.
 {{{git clone git@github.com:flamingo-geocms/flamingo.git}}}
 
-== Building ==
+=== Building ===
 
 When the git repo is cloned. Go to the created directory and run:
 {{{mvn package}}}
 
-== Running ==
+=== Running ===
 
 Before you can deploy these WARs in a Tomcat server, setup the database as explained on [[UsePostgreSQL]]. Also copy the [source:/java/libs/JavaMail/mail.jar mail.jar binary] to the Tomcat libs directory.
 
@@ -20,7 +20,7 @@ Login to the `viewer-admin` application using the username and password `admin`.
 
 {{{echo -n mypassword | sha1sum}}}
 
-== Monitoring ==
+=== Monitoring ===
 
 The following is optional. If you want to receive emails when services added in the geo services registry go offline:
 
