@@ -24,7 +24,7 @@ Install:
 This section is divided by the different options of the supported databases.
 In the packaged zip, there is a directory called "database", which contains scripts for each supported database.
 
-** Postgres 
+**Postgres**
 1. Create a user in the Postgres instance.
 {{{ 
     CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB; 
