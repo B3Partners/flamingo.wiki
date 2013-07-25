@@ -1,0 +1,25 @@
+== Documentation ==
+* [[Installation documentation | Install]]
+* [[Update documentation | Update]]
+* [[HowtoStandaloneViewer]]
+* [[UsePostgreSQL]] Setting up a PostgreSQL database with example data
+* [[UseMSSQL]] Setting up a MS SQL Server database with example data]
+
+* [http://documentation.flamingo-mc.org/flamingo4g/docs/conf-doc/index.html Configuration documentation Flash-motor]
+* [http://documentation.flamingo-mc.org/flamingo4g/docs/ref-doc/index/General.html Api- documentation Flash-motor]
+* [[JSDoc]] Generate JavaScript documentation with JSDoc tags]
+* [[SimpleConfigConvertor]] convert config xml from 3.x to 4.x]
+
+== User guides ==
+
+In the viewer-admin application click on the question mark item to open the manual. Additional guides are listed here:
+
+* [wiki:SLD_Support_en SLD support for Flamingo] (also available in [wiki:SLD_Support_nl dutch])
+
+== Replace Flamingo 3.x with the Flamingo 4.x ==
+If you want to use the new Flash based Flamingo and replace the old 3.x version you can read this [/wiki/ReplaceFlaMc Documentation] (dutch).
+
+== Release notes 3.3 >> 4.1 ==
+[wiki:ReleaseNotes41 Here] you can find the 'old' release notes
+
+[wiki:DocumentationDutch Here] you can find some dutch documentation (Outdated and possibly incorrect)
