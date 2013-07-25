@@ -131,7 +131,7 @@ For more details see:
 (For details see InstallTomcat)
 
 == 4. Deploy applications ==
-1. Copy the 2 .war files (viewer.war and viewer-admin.war) to the tomcat webapps directory
+1. Copy the 2 *.war files (viewer.war and viewer-admin.war) to the tomcat webapps directory
 
 (Also see DoDeploy for more info.)
 
