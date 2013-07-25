@@ -67,8 +67,8 @@ ToDo
 
 
 For more details see:
-* For postgres: [[wiki/UsePostgreSQL]]
-* For MS SQL server: [[wiki/UseMSSQL]]
+* For postgres: [[UsePostgreSQL]]
+* For MS SQL server: [[UseMSSQL]]
 
 == 3. Prepare Tomcat == 
 
