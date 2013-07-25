@@ -14,7 +14,4 @@
 
 In the viewer-admin application click on the question mark item to open the manual. Additional guides are listed here:
 
-* [wiki:SLD_Support_en SLD support for Flamingo] (also available in [wiki:SLD_Support_nl dutch])
-
-== Replace Flamingo 3.x with the Flamingo 4.x ==
-If you want to use the new Flash based Flamingo and replace the old 3.x version you can read this [[ReplaceFlaMc]] Documentation (dutch).
+* [[SLD support for Flamingo | http://svn.flamingo-mc.org/trac/wiki/SLD_Support_en]] (also available in [[Dutch | http://svn.flamingo-mc.org/trac/wiki/SLD_Support_en]])
