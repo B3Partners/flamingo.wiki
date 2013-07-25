@@ -24,9 +24,9 @@ Install:
 
 ## 2. Create Database and insert data ##
 This section is divided by the different options of the supported databases.
-In the packaged zip, there is a directory called "database", which contains scripts for each supported database.\\
+In the packaged zip, there is a directory called "database", which contains scripts for each supported database.
 
-### Postgres ###
+### Postgres
 1. Create a user in the Postgres instance.
 `
 CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB; 
@@ -89,7 +89,6 @@ For more details see:
 
 **For Oracle**
 `
-
 <Resource 
 	name="jdbc/geo_viewer" 
 	auth="Container" 
