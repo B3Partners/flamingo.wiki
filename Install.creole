@@ -1,7 +1,7 @@
 = Short manual for installing Flamingo4 =
 
 == 0. Download Flamingo ==
-Download the version of Flamingo of your choice. If you're uncertain which version suits you, we recommend using the stable version. This version is tested en considered usable for the public. You can find the downloads in this [/wiki/Download overview]. The download contains:
+Download the version of Flamingo of your choice. If you're uncertain which version suits you, we recommend using the stable version. This version is tested en considered usable for the public. You can find the downloads in this [[wiki/Download | overview]]. The download contains:
 * 2 .war-files
  ** viewer-admin.war: The administrative application. 
  ** viewer.war: The viewer application
