@@ -5,7 +5,7 @@ Download the version of Flamingo of your choice. If you're uncertain which versi
 * 2 .war-files
  * viewer-admin.war: The administrative application. 
  * viewer.war: The viewer application
-'''When the version of Flamingo is 4.3 or later, only 2 war files are needed'''
+**When the version of Flamingo is 4.3 or later, only 2 war files are needed**
 * Deps: dependencies needed for running the applications
 * Database: directory with sql scripts for creating a new database. For updating an existing database, please get you update script [/wiki/updatescripts here].
 
@@ -22,7 +22,7 @@ Install:
 
 == 2. Create Database and insert data ==
 This section is divided by the different options of the supported databases.
-In the packaged zip, there is a directory called "database", which contains scripts for each supported database.\\
+In the packaged zip, there is a directory called "database", which contains scripts for each supported database.
 
 ** Postgres 
 1. Create a user in the Postgres instance.
@@ -54,7 +54,7 @@ ToDo
 
 1. Create a user (for example: flamingo)
 1. Create a database owned by this user (for example, also named flamingo)
-'''Skip the next steps when the version is 4.3 or later'''
+**Skip the next steps when the version is 4.3 or later**
 1. Run the scripts (with the created user) contained in the "database" directory.
 
 
@@ -69,7 +69,7 @@ For more details see:
 3. Edit server.xml (on Ubuntu systems you can find it in: '/etc/tomcat6/server.xml') and add the Database connection settings. Search for the Search for the <GlobalNamingResources> and add the following element (use your own password instead of "secret"):
 
 
-** For Postgres
+**For Postgres**
 {{{
    <Resource 
 	name="jdbc/geo_viewer"
@@ -86,7 +86,7 @@ For more details see:
 />
 }}}
 
-** For Oracle
+**For Oracle**
 
 {{{
 
@@ -105,7 +105,7 @@ For more details see:
 />
 }}} 
 
-** For MSSQL
+**For MSSQL
 
 {{{
 <Resource name="jdbc/geo_viewer"
