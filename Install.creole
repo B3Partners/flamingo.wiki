@@ -9,7 +9,7 @@ Download the version of Flamingo of your choice. If you're uncertain which versi
 **When the version of Flamingo is 4.3 or later, only 2 war files are needed**
 
 * Deps: dependencies needed for running the applications
-* Database: directory with sql scripts for creating a new database. For updating an existing database, please get you update script [/wiki/updatescripts here].
+* Database: directory with sql scripts for creating a new database. For updating an existing database, please get you update script [[wiki/updatescripts | here]].
 
 == 1. Install Java,Tomcat and a database ==
 Install:
@@ -20,7 +20,7 @@ Install:
  ** Oracle (10g or newer)
  ** MSSQL (2000 or higher)
 
-(For more details see: PreInstall )
+(For more details see: [[PreInstall]] )
 
 == 2. Create Database and insert data ==
 This section is divided by the different options of the supported databases.
@@ -45,7 +45,7 @@ In the packaged zip, there is a directory called "database", which contains scri
 4. Execute downloaded script (in "database" directory).
 
 5. Insert admin user/password by creating a sha-1 digest. (default the password is 'admin')
-Here you can create your own sha-1 digest from any password you like to use: http://hash.online-convert.com/sha1-generator
+Here you can create your own sha-1 digest from any password you like to use: [[http://hash.online-convert.com/sha1-generator]]
 
 {{{insert into user_(username, password) values ('admin', '<digest>');}}}
 
@@ -65,8 +65,8 @@ ToDo
 
 
 For more details see:
-* For postgres: [wiki:UsePostgreSQL]
-* For MS SQL server: [wiki:UseMSSQL]
+* For postgres: [[wiki/UsePostgreSQL]]
+* For MS SQL server: [[wiki/UseMSSQL]]
 
 == 3. Prepare Tomcat == 
 
@@ -130,12 +130,12 @@ For more details see:
  />
 }}}
 
-(For details see InstallTomcat)
+(For details see [[wiki/InstallTomcat]])
 
 == 4. Deploy applications ==
 1. Copy the 2 *.war files (viewer.war and viewer-admin.war) to the tomcat webapps directory
 
-(Also see DoDeploy for more info.)
+(Also see [[wiki/DoDeploy]] for more info.)
 
 == 5. Test application == 
 1. Open a webbrowser and go to the page: http://<tomcathost>:<tomcatport>/viewer-admin
@@ -146,4 +146,4 @@ For more details see:
 
 
 == Extra ==
-See ConfigFiles for extra(optional) settings.
+See [[wiki/ConfigFiles]] for extra(optional) settings.
