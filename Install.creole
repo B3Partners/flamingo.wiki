@@ -25,15 +25,14 @@ This section is divided by the different options of the supported databases.
 In the packaged zip, there is a directory called "database", which contains scripts for each supported database.
 
 **Postgres**
-1. Create a user in the Postgres instance.
+1. Create a user in the Postgres instance
 {{{ 
-    CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB; 
+     CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB; 
 }}}
 2. Login with that created user to make sure all objects created are owned by this user. You can do this by using 
 {{{
      SET SESSION AUTHORIZATION flamingo4;
 }}}
-.
 3. Create a Database:
 {{{
     CREATE DATABASE flamingo4;
