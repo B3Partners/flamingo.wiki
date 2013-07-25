@@ -24,7 +24,8 @@ Install:
 This section is divided by the different options of the supported databases.
 In the packaged zip, there is a directory called "database", which contains scripts for each supported database.
 
-Postgres
+**Postgres**
+
 1. Create a user in the Postgres instance
 
 {{{CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB;}}}
@@ -68,11 +69,14 @@ For more details see:
 == 3. Prepare Tomcat == 
 
 1. In the 'unzipped download' you'll find 2 .jar files in: debs/lib/ Copy both files to the tomcat 'lib' folder (for example: /usr/share/tomcat6/lib/)
+
 2. In the 'unzipped download' you'll need to copy the .jar files from debs/endorsed to the tomcat 'endorsed' folder. This dir is configured in tomcat as -Djava.endorsed.dirs. Default tomcat searches for the endorsed directory in the [Catalina_base]/endorsed, you can then just create a folder named “endorsed” in [Catalina_base]. In ubuntu this is /usr/share/tomcat6/ by default, you can create a dir called 'endorsed' there and place the .jar files there. For windows (by default) this will be the tomcat install directory. There you can create a 'endorsed' dir and place the .jar files there.
+
 3. Edit server.xml (on Ubuntu systems you can find it in: '/etc/tomcat6/server.xml') and add the Database connection settings. Search for the Search for the <GlobalNamingResources> and add the following element (use your own password instead of "secret"):
 
 
 **For Postgres**
+
 {{{
    <Resource 
 	name="jdbc/geo_viewer"
@@ -92,7 +96,6 @@ For more details see:
 **For Oracle**
 
 {{{
-
 <Resource 
 	name="jdbc/geo_viewer" 
 	auth="Container" 
@@ -133,9 +136,11 @@ For more details see:
 (Also see DoDeploy for more info.)
 
 == 5. Test application == 
-- Open a webbrowser and go to the page: http://<tomcathost>:<tomcatport>/viewer-admin
-- A login page is shown. If flamingo 4.3 or later is installed the default password is 'flamingo' and the username 'admin'. '''DON'T FORGET TO CHANGE!'''. When using a earlier version of Flamingo you have created the password in one of the steps mentioned earlier.
-- If you can't login, properly something is wrong... :) Check the log file 'geo-viewer-admin.log' in the <catalina-base>/log directory.
+1. Open a webbrowser and go to the page: http://<tomcathost>:<tomcatport>/viewer-admin
+
+2. A login page is shown. If flamingo 4.3 or later is installed the default password is 'flamingo' and the username 'admin'. '''DON'T FORGET TO CHANGE!'''. When using a earlier version of Flamingo you have created the password in one of the steps mentioned earlier.
+
+3. If you can't login, properly something is wrong... :) Check the log file 'geo-viewer-admin.log' in the <catalina-base>/log directory.
 
 
 == Extra ==
