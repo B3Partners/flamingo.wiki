@@ -8,7 +8,7 @@
 
 **Skip step 4 when the version is 4.3 or later, Database is auto created**
 
-4. Run the [http://svn.flamingo-mc.org/trac/raw-attachment/wiki/UsePostgreSQL/flamingo_postgresql-4.2.zip SQL script] with the example application
+4. Run the [[SQL script| http://svn.flamingo-mc.org/trac/raw-attachment/wiki/UsePostgreSQL/flamingo_postgresql-4.2.zip]] with the example application
 
 5. Download the PostgreSQL JDBC driver from http://jdbc.postgresql.org/download.html and save it in the Tomcat lib directory
 
