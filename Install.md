@@ -5,7 +5,9 @@ Download the version of Flamingo of your choice. If you're uncertain which versi
 * 2 .war-files
  * viewer-admin.war: The administrative application. 
  * viewer.war: The viewer application
+
 **When the version of Flamingo is 4.3 or later, only 2 war files are needed**
+
 * Deps: dependencies needed for running the applications
 * Database: directory with sql scripts for creating a new database. For updating an existing database, please get you update script [/wiki/updatescripts here].
 
@@ -24,11 +26,11 @@ Install:
 This section is divided by the different options of the supported databases.
 In the packaged zip, there is a directory called "database", which contains scripts for each supported database.\\
 
-** Postgres 
+### Postgres ###
 1. Create a user in the Postgres instance.
-{{{ 
+`
 CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB; 
-}}}
+`
 2. Login with that created user to make sure all objects created are owned by this user. You can do this by using 
 `
  SET SESSION AUTHORIZATION flamingo4;
@@ -38,7 +40,9 @@ CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB;
 `
 CREATE DATABASE flamingo4;
 `
+
 **Skip the next steps (4 and 5) when the version is 4.3 or later. All the needed Database objects are created when the application is started. Also a default admin user is created. Username: 'admin' Password: 'flamingo' Don't forget to change it! **
+
 4. Execute downloaded script (in "database" directory).
 5. Insert admin user/password by creating a sha-1 digest. (default the password is 'admin')
 Here you can create your own sha-1 digest from any password you like to use: http://hash.online-convert.com/sha1-generator
