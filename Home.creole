@@ -14,4 +14,4 @@ Here are some useful links:
 === Future development ===
 
 *[[Roadmap | http://github.com/flamingo-geocms/flamingo/issues/milestones]]
-*[[Proposals]]
+*[[Proposals | http://github.com/flamingo-geocms/flamingo/issues?labels=enhancement]]
