@@ -34,7 +34,7 @@ CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB;
 2. Login with that created user to make sure all objects created are owned by this user. You can do this by using 
 `
  SET SESSION AUTHORIZATION flamingo4;
- `
+`
 .
 3. Create a Database:
 `
@@ -63,7 +63,7 @@ For more details see:
 * For postgres: [wiki:UsePostgreSQL]
 * For MS SQL server: [wiki:UseMSSQL]
 
-## 3. Prepare Tomcat ## 
+## 3. Prepare Tomcat 
 
 1. In the 'unzipped download' you'll find 2 .jar files in: debs/lib/ Copy both files to the tomcat 'lib' folder (for example: /usr/share/tomcat6/lib/)
 2. In the 'unzipped download' you'll need to copy the .jar files from debs/endorsed to the tomcat 'endorsed' folder. This dir is configured in tomcat as -Djava.endorsed.dirs. Default tomcat searches for the endorsed directory in the [Catalina_base]/endorsed, you can then just create a folder named “endorsed” in [Catalina_base]. In ubuntu this is /usr/share/tomcat6/ by default, you can create a dir called 'endorsed' there and place the .jar files there. For windows (by default) this will be the tomcat install directory. There you can create a 'endorsed' dir and place the .jar files there.
@@ -88,7 +88,6 @@ For more details see:
 `
 
 **For Oracle**
-
 `
 
 <Resource 
@@ -107,7 +106,6 @@ For more details see:
 ` 
 
 **For MSSQL**
-
 `
 <Resource name="jdbc/geo_viewer"
 	auth="Container"
