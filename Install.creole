@@ -3,8 +3,8 @@
 == 0. Download Flamingo ==
 Download the version of Flamingo of your choice. If you're uncertain which version suits you, we recommend using the stable version. This version is tested en considered usable for the public. You can find the downloads in this [/wiki/Download overview]. The download contains:
 * 2 .war-files
- * viewer-admin.war: The administrative application. 
- * viewer.war: The viewer application
+ ** viewer-admin.war: The administrative application. 
+ ** viewer.war: The viewer application
 
 **When the version of Flamingo is 4.3 or later, only 2 war files are needed**
 
@@ -16,9 +16,9 @@ Install:
 * Java (JDK 1.6 or newer)
 * Tomcat (6 or newer)
 * A database, currently supported
- * Postgres (8.4 or newer)
- * Oracle (10g or newer)
- * MSSQL (2000 or higher)
+ ** Postgres (8.4 or newer)
+ ** Oracle (10g or newer)
+ ** MSSQL (2000 or higher)
 
 (For more details see: PreInstall )
 
