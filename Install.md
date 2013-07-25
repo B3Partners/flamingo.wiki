@@ -40,7 +40,7 @@ CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB;
 `
 CREATE DATABASE flamingo4;
 ` 
->**Skip the next steps (4 and 5) when the version is 4.3 or later. All the needed Database objects are created when the application is started. Also a default admin user is created. Username: 'admin' Password: 'flamingo' Don't forget to change it!**>
+> **Skip the next steps (4 and 5) when the version is 4.3 or later. All the needed Database objects are created when the application is started. Also a default admin user is created. Username: 'admin' Password: 'flamingo' Don't forget to change it!**>
 4. Execute downloaded script (in "database" directory).
 5. Insert admin user/password by creating a sha-1 digest. (default the password is 'admin')
 Here you can create your own sha-1 digest from any password you like to use: http://hash.online-convert.com/sha1-generator
