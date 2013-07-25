@@ -1,4 +1,4 @@
-Follow the following steps to set up Flamingo4 using MS SQL server
+Follow the following steps to set up Flamingo4 using MS SQL server (only works for 4.2)
 == SQL Server ==
 1. Create a user (for example: flamingo)
 
