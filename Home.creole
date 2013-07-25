@@ -4,19 +4,14 @@ We are still developing cool new things in Flamingo 4. Also the Wiki is getting 
 
 Here are some useful links:
 
-[[Start]]
+*[[Start]]
+*[[Download Download]]
+*[[Documentation]]
+*[[Get involved | GetInvolved]]
+*[[Mailing lists | MailingLists]]
+*[[About Flamingo 4|About]]
 
-[[Download Download]]
+=== Future development ===
 
-[[Documentation]]
-
-[[Get involved | GetInvolved]]
-
-[[Mailing lists | MailingLists]]
-
-[[About Flamingo 4|About]]
-
-= Future development =
-
-[[Roadmap]]
-[[Proposals]]
+*[[Roadmap]]
+*[[Proposals]]
