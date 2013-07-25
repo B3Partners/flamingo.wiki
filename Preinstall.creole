@@ -1,7 +1,5 @@
 = Pre-installatie informatie =
 
-[[PageOutline]]
-
 == Operating system ==
 
 * Linux, 32 of 64 bit (voorkeur)
