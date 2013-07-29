@@ -29,7 +29,7 @@ The best way to do this is:
   4. column 'value' in the table 'application_layer_details', if so also skip sub script 17 and execute the rest of the script
   5. table 'feature_type_relation', if so also skip sub script 18 and execute the rest of the script
   6. column 'feature_type' in the table 'configured_attribute', if so also skip sub script 19 and execute the rest of the script
-  7. table 'metadata', if so also skip sub script 19 and execute the rest of the script
+  7. table 'metadata', if so also skip sub script 20 and execute the rest of the script
 
 
 
