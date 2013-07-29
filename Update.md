@@ -7,7 +7,7 @@ The context of the viewer-admin.war is changed, make sure this is done when depl
 `<tomcat-dir>/conf/Catalina/localhost/viewer-admin.xml`
 
 There, check the <Context> tag:
-`<Context path="/viewer-admin"** crossContext="true"** antiJARLocking="true" disableURLRewriting="true">`
+`<Context path="/viewer-admin" crossContext="true" antiJARLocking="true" disableURLRewriting="true">`
 check if the tag has a **'crossContext="true"'** attribute.
 
 ## Update Database
