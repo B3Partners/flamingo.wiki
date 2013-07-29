@@ -1,8 +1,7 @@
 ## Update war files
 Updating the war files is the same for all versions:
-- Stop tomcat
-- Replace the war files
-- Start tomcat
+- Undeploy applications with the tomcat manager.
+- Place the .war files in the webapp directory
 
 ## Update Database
 Good news and bad news... \\
