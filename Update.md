@@ -3,11 +3,12 @@ Updating the war files is the same for all versions:
 - Undeploy applications with the tomcat manager.
 - Place the .war files in the webapp directory
 
-The context of the viewer-admin.war is changed, make sure this is done in when deploying. To check this go to: 
+The context of the viewer-admin.war is changed, make sure this is done when deploying a update. To check this go to: 
 `<tomcat-dir>/conf/Catalina/localhost/viewer-admin.xml`
-There check the <Context> tag:
-`<Context path="/viewer-admin" crossContext="true" antiJARLocking="true" disableURLRewriting="true">`
-check if the tag has a 'crossContext="true"' attribute.
+
+There, check the <Context> tag:
+`<Context path="/viewer-admin"** crossContext="true"** antiJARLocking="true" disableURLRewriting="true">`
+check if the tag has a **'crossContext="true"'** attribute.
 
 ## Update Database
 Good news and bad news... \\
