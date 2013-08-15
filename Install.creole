@@ -71,7 +71,7 @@ For more details see:
 * For MS SQL server: [[UseMSSQL]]
 
 === 3. Prepare Tomcat === 
-Download the deps needed in tomcat: [http://documentation.flamingo-mc.org/dep.zip]
+Download the dependency jars needed in tomcat: [[http://documentation.flamingo-mc.org/deps.zip | Deps]]
 
 1. In the 'unzipped deps' you'll find 2 .jar files in: debs/lib/ Copy both files to the tomcat 'lib' folder (for example: /usr/share/tomcat6/lib/)
 
