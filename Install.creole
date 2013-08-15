@@ -10,7 +10,7 @@ The release contains:
  ** viewer-admin.war: The administrative application. 
  ** viewer.war: The viewer application
 
-**When the version of Flamingo is 4.3 or later, only 2 war files are needed. The following is not used any more.**
+**When the version of Flamingo is 4.3 or later, only 2 war files are zipped. The following is not zipped any more.**
 
 * Deps: dependencies needed for running the applications
 * Database: directory with sql scripts for creating a new database. For updating an existing database, please see [[Update]]
@@ -71,10 +71,11 @@ For more details see:
 * For MS SQL server: [[UseMSSQL]]
 
 === 3. Prepare Tomcat === 
+Download the deps needed in tomcat: [http://documentation.flamingo-mc.org/dep.zip]
 
-1. In the 'unzipped download' you'll find 2 .jar files in: debs/lib/ Copy both files to the tomcat 'lib' folder (for example: /usr/share/tomcat6/lib/)
+1. In the 'unzipped deps' you'll find 2 .jar files in: debs/lib/ Copy both files to the tomcat 'lib' folder (for example: /usr/share/tomcat6/lib/)
 
-2. In the 'unzipped download' you'll need to copy the .jar files from debs/endorsed to the tomcat 'endorsed' folder. This dir is configured in tomcat as -Djava.endorsed.dirs. Default tomcat searches for the endorsed directory in the [Catalina_base]/endorsed, you can then just create a folder named “endorsed” in [Catalina_base]. In ubuntu this is /usr/share/tomcat6/ by default, you can create a dir called 'endorsed' there and place the .jar files there. For windows (by default) this will be the tomcat install directory. There you can create a 'endorsed' dir and place the .jar files there.
+2. In the 'unzipped deps' you'll need to copy the .jar files from debs/endorsed to the tomcat 'endorsed' folder. This dir is configured in tomcat as -Djava.endorsed.dirs. Default tomcat searches for the endorsed directory in the [Catalina_base]/endorsed, you can then just create a folder named “endorsed” in [Catalina_base]. In ubuntu this is /usr/share/tomcat6/ by default, you can create a dir called 'endorsed' there and place the .jar files there. For windows (by default) this will be the tomcat install directory. There you can create a 'endorsed' dir and place the .jar files there.
 
 3. Edit server.xml (on Ubuntu systems you can find it in: '/etc/tomcat6/server.xml') and add the Database connection settings. Search for the Search for the <GlobalNamingResources> and add the following element (use your own password instead of "secret"):
 
