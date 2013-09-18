@@ -8,7 +8,7 @@ Getting the code is easily done by the following command.
 === Building ===
 
 When the git repo is cloned. Go to the created directory and run:
-{{{mvn package}}}
+{{{mvn install}}}
 
 === Running ===
 
