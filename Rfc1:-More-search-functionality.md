@@ -25,14 +25,15 @@ The modules which are affected by these changes are split in the viewer and view
 * In the viewer, the search component must be changed to honour the new layout configured at the viewer-admin.
 * For the new possibilities, the search component must be able to execute the new ways of searching. 
 * For auto-suggest the input box must be able to handle suggestions  
+
 ### Viewer-admin  
 Searching in on unified dataset and the possibility to use auto-suggest requires the use of a third-party component: Solr. This is a indexing and searching application. It will be configured and managed via the viewer-admin.
 * In the viewer-admin there will be menu item for managing the datasets for searching.
 ** Adding and removing datasets
 ** Manual updating of the index
 ** Automatic updating of the index
-* In the layoutmanager it must be possible to configure the searchcomponent with all the new options
-* 
+* In the layoutmanager it must be possible to configure the searchcomponent with all the new options  
+
 ## Backwards compatibility
-We foresee no incompatibility with older version. All the old configurations will be kept and remain functional.
+We foresee no incompatibility with older version. All the old configurations will be kept and remain functional.  
 # Voting history
