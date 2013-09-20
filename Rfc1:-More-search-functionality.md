@@ -8,7 +8,7 @@ There will be more searchentries:
 2. Based on a featuresource (it can be configured on which attributes the query must be done)
 
 ## Active layers
-At each search entry the admin can determine which layers **must** be active (if it's not active, it will be activated).
+At each search entry the admin can determine which layers **must** be active (if it's not active, it will be activated). This goes two ways: a dataset can only be searched when the layers is switched on.
 ## Layout of results
 Via a textfield the result of the searchaction can be determined.
 
@@ -27,7 +27,8 @@ The modules which are affected by these changes are split in the viewer and view
 * For auto-suggest the input box must be able to handle suggestions  
 
 ### Viewer-admin  
-Searching in on unified dataset and the possibility to use auto-suggest requires the use of a third-party component: Solr. This is a indexing and searching application. It will be configured and managed via the viewer-admin.
+
+Building an index and the possibility to use auto-suggest requires the use of a third-party component: Solr. This is a indexing and searching application. It will be configured and managed via the viewer-admin.
 * In the viewer-admin there will be menu item for managing the datasets for searching:  
        Adding and removing datasets  
        Manual updating of the index  
