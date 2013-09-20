@@ -3,9 +3,9 @@ The current search functionality enables the user to search through an ArcGIS ge
 # Functional changes
 There changes will consist of several new functionalities.
 ## More ways of searching
-There will be more searchentries:
-1. A manual list
-1. Based on a featuresource (it can be configured on which attributes the query must be done)
+There will be more searchentries:  
+1. A manual list  
+2. Based on a featuresource (it can be configured on which attributes the query must be done)
 
 ## Active layers
 At each search entry the admin can determine which layers **must** be active (if it's not active, it will be activated).
@@ -24,8 +24,8 @@ The modules which are affected by these changes are split in the viewer and view
 ### Viewer
 * In the viewer, the search component must be changed to honour the new layout configured at the viewer-admin.
 * For the new possibilities, the search component must be able to execute the new ways of searching. 
-* For auto-suggest the input box must be able to handle suggestions
-### Viewer-admin
+* For auto-suggest the input box must be able to handle suggestions  
+### Viewer-admin  
 Searching in on unified dataset and the possibility to use auto-suggest requires the use of a third-party component: Solr. This is a indexing and searching application. It will be configured and managed via the viewer-admin.
 * In the viewer-admin there will be menu item for managing the datasets for searching.
 ** Adding and removing datasets
