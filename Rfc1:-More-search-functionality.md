@@ -5,7 +5,7 @@ There changes will consist of several new functionalities.
 ## More ways of searching
 There will be more searchentries:
 1. A manual list
-2. Based on a featuresource (it can be configured on which attributes the query must be done)
+1. Based on a featuresource (it can be configured on which attributes the query must be done)
 
 ## Active layers
 At each search entry the admin can determine which layers **must** be active (if it's not active, it will be activated).
