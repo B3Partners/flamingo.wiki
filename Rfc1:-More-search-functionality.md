@@ -28,10 +28,10 @@ The modules which are affected by these changes are split in the viewer and view
 
 ### Viewer-admin  
 Searching in on unified dataset and the possibility to use auto-suggest requires the use of a third-party component: Solr. This is a indexing and searching application. It will be configured and managed via the viewer-admin.
-* In the viewer-admin there will be menu item for managing the datasets for searching.
-** Adding and removing datasets
-** Manual updating of the index
-** Automatic updating of the index
+* In the viewer-admin there will be menu item for managing the datasets for searching:
+* * 1. 1. Adding and removing datasets
+* * 1. 1. Manual updating of the index
+* * 1. 1. Automatic updating of the index
 * In the layoutmanager it must be possible to configure the searchcomponent with all the new options  
 
 ## Backwards compatibility
