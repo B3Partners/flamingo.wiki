@@ -1,4 +1,4 @@
-Before building from source you must install a commandline git client and Apache Maven
+Before building from source you must install a commandline git client and Apache Maven3.
 
 === Getting the code ===
 
