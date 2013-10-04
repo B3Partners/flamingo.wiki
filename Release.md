@@ -55,4 +55,7 @@ How to make a release.
 
 * Go to github and make a release.
 
+* Rename the builded war's (remove the version number) and drop them in the upload box.
+
 * Add some change text. And publish the release.
+
