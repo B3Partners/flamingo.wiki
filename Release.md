@@ -2,6 +2,7 @@ How to make a release.
 
 1. Make sure your local repo is up to date
 `git checkout master`
+
 `git pull`
 2. Create branch for tag
 `git checkout -b release/v4.3.1`
@@ -9,13 +10,21 @@ How to make a release.
 `git push origin release/v4.3.1`
 4. Change the version number in the pom.xml files
 `gedit pom.xml`
+
 `gedit viewer/pom.xml`
+
 `gedit viewer-admin/pom.xml`
+
 `gedit viewer-commons/pom.xml`
+
 `gedit viewer-config-persistence/pom.xml`
+
 `gedit web-commons/pom.xml`
+
 `git commit *pom.xml`
+
 `git push` 
+
 5. create tag
 `git tag -f -a v4.3.1 `
 `git checkout v4.3.1`
