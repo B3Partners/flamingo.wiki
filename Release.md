@@ -7,3 +7,5 @@ How to make a release.
 3. Create Tag
 `git tag -a v4.3.1`
 4. Push tag 
+`git checkout v4.3.1`
+`git push origin v4.3.1`
