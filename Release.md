@@ -7,12 +7,22 @@ How to make a release.
 `git checkout -b release/v4.3.1`
 3. Push naar origin
 `git push origin release/v4.3.1`
-4. Change the version number in the main pom.xml
+4. Change the version number in the pom.xml files
 `gedit pom.xml`
-`git commit pom.xml`
+`gedit viewer/pom.xml`
+`gedit viewer-admin/pom.xml`
+`gedit viewer-commons/pom.xml`
+`gedit viewer-config-persistence/pom.xml`
+`gedit web-commons/pom.xml`
+`git commit *pom.xml`
 `git push` 
 5. create tag
-`git tag -f v4.3.1`
+`git tag -f -a v4.3.1 `
 `git checkout v4.3.1`
 `git push origin v4.3.1`
-6. Change the version number in the main pom.xml
+6. Checkout master and change the version in the pom.xml with -SNAPSHOT (for example: 4.3.1-SNAPSHOT)
+`gedit pom.xml`
+7. Push master
+`git push master`
+
+
