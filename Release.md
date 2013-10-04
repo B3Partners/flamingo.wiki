@@ -5,7 +5,8 @@ How to make a release.
 `git pull`
 2. Create branch for tag
 `git checkout -b release/v4.3.1`
-`git tag -a v4.3.1`
+3. Push naar origin
+`git push origin release/v4.3.1`
 3. Push tag 
 `git checkout v4.3.1`
 `git push origin v4.3.1`
