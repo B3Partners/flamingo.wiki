@@ -49,4 +49,10 @@ How to make a release.
 7. Push master
 `git push master`
 
+8. build release
+`git checkout release/v4.3.1`
+`mvn install`
 
+9. Go to github and make a release.
+
+10. Add some change text. And publish the release.
