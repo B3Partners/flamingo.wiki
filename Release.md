@@ -4,6 +4,6 @@ How to make a release.
 `git checkout master`
 `git pull`
 2. Change the version number in the main pom.xml
-2. Create Tag
+3. Create Tag
 `git tag -a v4.3.1`
-3. Push tag 
+4. Push tag 
