@@ -38,3 +38,9 @@ Building an index and the possibility to use auto-suggest requires the use of a 
 ## Backwards compatibility
 We foresee no incompatibility with older version. All the old configurations will be kept and remain functional.  
 # Voting history
+The proposal is accepted with the +1's from the PMC. 
+* André Weijmer +1
+* Marten Terpstra +1
+* Roy Braam +1
+* Meine Toonen +1
+Thanks to Ron Wardenier for his input from the user side of Flamingo4.
