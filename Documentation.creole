@@ -1,5 +1,5 @@
 == Documentation ==
-* [[Data directory | data-dir ]]
+* [[Data directory | Data-directory ]]
 * [[Installation documentation | Install]]
 * [[Update documentation | Update]]
 * [[HowtoStandaloneViewer]]
