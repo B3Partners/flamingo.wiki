@@ -19,7 +19,7 @@ ToDo
 
 On Linux platforms the location of the Flamingo data directory is controlled by the FLAMINGO_DATA_DIR environment variable. Setting the variable can be achieved with the following command (in a bash shell):
 
-> % export FLAMINGO_DATA_DIR=/opt/flamingo_data
+> export FLAMINGO_DATA_DIR=/opt/flamingo_data
 
 Place the command in the .bash_profile or .bashrc file (again assuming a bash shell). Ensure that this done for the user running Flamingo. Ensure the permissions are correct.
 
