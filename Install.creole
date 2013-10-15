@@ -15,7 +15,8 @@ The release contains:
 * Deps: dependencies needed for running the applications
 * Database: directory with sql scripts for creating a new database. For updating an existing database, please see [[Update]]
 
-* [[Set the data directory |  data-directory]]
+----
+* You have to [[set the data directory |  data-directory]]
 
 === 1. Install Java,Tomcat and a database ===
 Install:
