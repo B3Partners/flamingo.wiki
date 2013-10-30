@@ -5,7 +5,7 @@
 * [[HowtoStandaloneViewer]]
 * [[UsePostgreSQL]] Setting up a PostgreSQL database with example data
 * [[UseMSSQL]] Setting up a MS SQL Server database with example data]
-* [[UseSolr]] Setting up a Solr Server for indexed search and autosuggest]
+* [[Use-solr-for-searching]] Setting up a Solr Server for indexed search and autosuggest]
 
 * http://documentation.flamingo-mc.org/flamingo4g/docs/conf-doc/index.html Configuration documentation Flash-motor
 * http://documentation.flamingo-mc.org/flamingo4g/docs/ref-doc/index/General.html Api- documentation Flash-motor
