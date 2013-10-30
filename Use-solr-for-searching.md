@@ -1,10 +1,12 @@
 # Installation
-1. Set up the viewer admin for setting up the configuration for solr. See ad 1.
+1. Set up the viewer admin for setting up the configuration for solr. See ad 1. Set the variable to true for the viewer-admin and to false for the viewer.
+1. Start the viewer-admin
 1. Drop the war in a directory (we recommend the flamingo data directory)
 1. Link to the war via [[ this | Solr-tomcat.xml ]] xml file. 
   1. Replace the directory in which the war file resides
   1. Symlink from ${catalina.base}/conf/Catalina/localhost/solr.xml to the xml file
-1. Start
+1. Start solr
+1. Shield solr from the outside world. You can use apache webserver for example, using [[ this | apacheConfigShieldSolr]] configuration.
 
 ad 1.
 >     <context-param>
