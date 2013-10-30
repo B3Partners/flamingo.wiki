@@ -1,7 +1,7 @@
 # Installation
 1. Set up the viewer admin for setting up the configuration for solr. See ad 1.
 1. Drop the war in a directory (we recommend the flamingo data directory)
-1. Link to the war via [this | solr-tomcat.xml] xml file. 
+1. Link to the war via [[ this | Solr-tomcat.xml ]] xml file. 
   1. Replace the directory in which the war file resides
   1. Symlink from ${catalina.base}/conf/Catalina/localhost/solr.xml to the xml file
 1. Start
