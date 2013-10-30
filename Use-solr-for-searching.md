@@ -1,5 +1,5 @@
 # Installation
-1. Set up the viewer admin for setting up the configuration for solr. See ad 1. Set the variable to true for the viewer-admin and to false for the viewer.
+1. Set up the viewer admin for setting up the configuration for solr. See ad 1. Set the variable "flamingo.solr.setup" to true for the viewer-admin and to false for the viewer.
 1. Start the viewer-admin
 1. Drop the war in a directory (we recommend the flamingo data directory)
 1. Link to the war via [[ this | Solr-tomcat.xml ]] xml file. 
@@ -17,6 +17,13 @@ ad 1.
 >         <param-name>flamingo.solr.setup</param-name>
 >         <param-value>true</param-value>
 >     </context-param>
+>      <context-param>
+>        <description>
+>            The url on where the solr server is to be found.
+>        </description>
+>        <param-name>flamingo.solr.url</param-name>
+>        <param-value>http://localhost:8084/solr/</param-value>
+>    </context-param>
 
 # FAQ
 1. I get an error opening the solr url. I get the following error "HTTP Status 500 - {msg=SolrCore 'collection1' is not available due to init failure"
