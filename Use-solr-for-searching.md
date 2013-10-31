@@ -28,7 +28,7 @@ ad 1.
 # FAQ
 1. I get an error opening the solr url. I get the following error "HTTP Status 500 - {msg=SolrCore 'collection1' is not available due to init failure"
  1. Answer: Stop the solr webapp from the manager, Start the viewer-admin, start the solr webapp. The viewer-admin sets variables needed for solr. Alternatively, you could set a variable in the JvM point to the datadirectory. Edit the file bin/setclasspath.sh under the root of the Tomcat installation. Specify the solr.solr.home system property by setting the CATALINA_OPTS variable: 
-> CATALINA_OPTS="-Dsolr.solr.home=<flamingo_datadirectory>/.solr"
+ `CATALINA_OPTS="-Dsolr.solr.home=<flamingo_datadirectory>/.solr" `
 
 
 # How to use
