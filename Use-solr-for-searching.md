@@ -27,7 +27,7 @@ ad 1.
 
 # FAQ
 1. I get an error opening the solr url. I get the following error "HTTP Status 500 - {msg=SolrCore 'collection1' is not available due to init failure"
- 1. Answer: Stop the solr webapp from the manager, Start the viewer-admin, start the solr webapp. The viewer-admin sets variables needed for solr.
+ 1. Answer: Stop the solr webapp from the manager, Start the viewer-admin, start the solr webapp. The viewer-admin sets variables needed for solr. Alternatively, you could set a variable in the JvM point to the datadirectory. solr.solr.home -> <flamingo_datadirectory>/.solr
 
 # How to use
 ToDo
