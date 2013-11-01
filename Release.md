@@ -9,6 +9,7 @@ How to make a release.
 * Push naar origin
 `git push origin release/v4.3.1`
 * Change the version number in the pom.xml files (update the number and remove 'snapshot')
+
 `gedit pom.xml */pom.xml`
 
 `git commit *pom.xml`
