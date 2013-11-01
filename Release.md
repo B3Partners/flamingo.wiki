@@ -25,29 +25,23 @@ How to make a release.
 `git push origin v4.3.1`
 
 * Checkout master and change the version in the pom.xml with -SNAPSHOT (for example: 4.3.1-SNAPSHOT)
-`gedit pom.xml`
 
-`gedit viewer/pom.xml`
+`git checkout master`
 
-`gedit viewer-admin/pom.xml`
-
-`gedit viewer-commons/pom.xml`
-
-`gedit viewer-config-persistence/pom.xml`
-
-`gedit web-commons/pom.xml`
+`gedit pom.xml */pom.xml`
 
 `git commit *pom.xml`
 * Push master
-`git push master`
+`git push`
 
 * build release
 `git checkout release/v4.3.1`
-`mvn install`
+`mvn clean install`
 
-* Go to github and make a release.
+* Go to github, klik on the releases link. At the top there is a non release tag. Edit the Tag and add some text
 
 * Rename the builded war's (remove the version number) and drop them in the upload box.
 
-* Add some change text. And publish the release.
+* Publish the release.
 
+* Mail the mailing list
