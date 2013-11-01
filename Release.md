@@ -8,18 +8,8 @@ How to make a release.
 `git checkout -b release/v4.3.1`
 * Push naar origin
 `git push origin release/v4.3.1`
-* Change the version number in the pom.xml files
-`gedit pom.xml`
-
-`gedit viewer/pom.xml`
-
-`gedit viewer-admin/pom.xml`
-
-`gedit viewer-commons/pom.xml`
-
-`gedit viewer-config-persistence/pom.xml`
-
-`gedit web-commons/pom.xml`
+* Change the version number in the pom.xml files (update the number and remove 'snapshot')
+`gedit pom.xml */pom.xml`
 
 `git commit *pom.xml`
 
