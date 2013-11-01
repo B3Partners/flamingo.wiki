@@ -11,7 +11,7 @@
 * http://documentation.flamingo-mc.org/flamingo4g/docs/ref-doc/index/General.html Api- documentation Flash-motor
 * [[JSDoc]] Generate JavaScript documentation with JSDoc tags]
 * [[SimpleConfigConvertor]] convert config xml from 3.x to 4.x]
-
+* [[Release]] How to make a release
 == User guides ==
 
 In the viewer-admin application click on the question mark item to open the manual. Additional guides are listed here:
