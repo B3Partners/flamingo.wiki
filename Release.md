@@ -20,6 +20,7 @@ How to make a release.
 `git tag -f -a v4.3.1 `
 
 `git checkout v4.3.1`
+(negeer de melding over 'detached head state', je kan hier niks committen)
 
 `git push origin v4.3.1`
 
