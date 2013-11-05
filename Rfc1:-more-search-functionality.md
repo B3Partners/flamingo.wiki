@@ -37,6 +37,9 @@ Building an index and the possibility to use auto-suggest requires the use of a 
 
 ## Backwards compatibility
 We foresee no incompatibility with older version. All the old configurations will be kept and remain functional.  
+
+## Reference to code
+The functionality is being implemented in the following branch: [[ https://github.com/flamingo-geocms/flamingo/tree/feat/solrsearch ]]
 # Voting history
 The proposal is accepted with the +1's from the PMC. 
 * André Weijmer +1
