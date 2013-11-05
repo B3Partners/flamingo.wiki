@@ -5,15 +5,16 @@
 * [[HowtoStandaloneViewer]]
 * [[UsePostgreSQL]] Setting up a PostgreSQL database with example data
 * [[UseMSSQL]] Setting up a MS SQL Server database with example data]
-* [[Use-solr-for-searching]] Setting up a Solr Server for indexed search and autosuggest]
+* [[Use-solr-for-searching]] Setting up a Solr Server for indexed search and autosuggest
 
 * http://documentation.flamingo-mc.org/flamingo4g/docs/conf-doc/index.html Configuration documentation Flash-motor
 * http://documentation.flamingo-mc.org/flamingo4g/docs/ref-doc/index/General.html Api- documentation Flash-motor
-* [[JSDoc]] Generate JavaScript documentation with JSDoc tags]
-* [[SimpleConfigConvertor]] convert config xml from 3.x to 4.x]
+* [[JSDoc]] Generate JavaScript documentation with JSDoc tags
+* [[SimpleConfigConvertor]] convert config xml from 3.x to 4.x
 * [[Release]] How to make a release
 == User guides ==
 
 In the viewer-admin application click on the question mark item to open the manual. Additional guides are listed here:
 
 * [[SLD support for Flamingo | http://svn.flamingo-mc.org/trac/wiki/SLD_Support_en]] (also available in [[Dutch | http://svn.flamingo-mc.org/trac/wiki/SLD_Support_en]])
+* [[Search configuration | SearchConfiguration]]
