@@ -3,7 +3,7 @@ How to make a release.
 * Make sure your local repo is up to date
 `git checkout master`
 
-`git pull`
+`git pull --rebase`
 * Create branch for tag
 `git checkout -b release/v4.3.1`
 * Push naar origin
