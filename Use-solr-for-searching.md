@@ -8,7 +8,7 @@
 1. Start solr
 1. Shield solr from the outside world. You can use apache webserver for example, using [[ this | apacheConfigShieldSolr]] configuration.
 
-ad 1.: Defining the context variables in wh
+ad 1.: Defining the context variables in web.xml
 >     <context-param>
 >         <description>
 >             Configure whether or not this web application had to create the directory structure for solr. Default is false. Set to true for the viewer-admin, because the 
@@ -39,6 +39,14 @@ ad 1.: Defining the context variables in wh
 >        <param-name>flamingo.solr.url</param-name>
 >        <param-value>http://localhost:8084/solr/</param-value>
 >      </context-param>
+
+ad 1: Configuring the context parameters in context.xml (or in Tomcat/conf/Catalina/<sites-instance>/viewe(-admin).xml
+
+>
+>       <Parameter name="flamingo.data.dir" value="/opt/flamingo_data" override="false"/>
+>       <Parameter name="flamingo.solr.url" value="http://webkaart.b3p.nl/solr/" override="false"/>
+>       <Parameter name="flamingo.solr.schedule" value="0 1 * ? * *" override="false"/>
+>
 
 # FAQ
 1. I get an error opening the solr url. I get the following error "HTTP Status 500 - {msg=SolrCore 'collection1' is not available due to init failure"
