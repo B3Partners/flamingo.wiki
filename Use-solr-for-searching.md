@@ -1,5 +1,5 @@
 # Installation
-1. Set up the viewer admin for setting up the configuration for solr. See ad 1. Set the variable "flamingo.solr.setup" to true for the viewer-admin and to false for the viewer.
+1. Set up the viewer admin for setting up the configuration for solr. See ad 1. Seting the contextvariables
 1. Start the viewer-admin
 1. Drop the war in a directory (we recommend the flamingo data directory)
 1. Link to the war via [[ this | Solr-tomcat.xml ]] xml file. 
@@ -8,7 +8,7 @@
 1. Start solr
 1. Shield solr from the outside world. You can use apache webserver for example, using [[ this | apacheConfigShieldSolr]] configuration.
 
-ad 1.
+ad 1.: Defining the context variables in wh
 >     <context-param>
 >         <description>
 >             Configure whether or not this web application had to create the directory structure for solr. Default is false. Set to true for the viewer-admin, because the 
@@ -17,13 +17,28 @@ ad 1.
 >         <param-name>flamingo.solr.setup</param-name>
 >         <param-value>true</param-value>
 >     </context-param>
+>     <context-param>
+>         <description>
+>            Configure the directory at which the flamingo data directory is located. This application must have permissions to write/read to that directory. In this directory the solr configuration and index will be located.
+>        </description>
+>        <param-name>flamingo.data.dir</param-name>
+>        <param-value>/opt/flamingo_data</param-value>
+>     </context-param>
+>      <context-param>
+>         <description>
+>             Configure at which interval in minutes the solr indexing job should be run.
+>             Comment out this parameter or set to -1 to disable.
+>         </description>
+>         <param-name>flamingo.solr.schedule</param-name>
+>         <param-value>0 10 * 1 * *</param-value>
+>       </context-param>
 >      <context-param>
 >        <description>
 >            The url on where the solr server is to be found.
 >        </description>
 >        <param-name>flamingo.solr.url</param-name>
 >        <param-value>http://localhost:8084/solr/</param-value>
->    </context-param>
+>      </context-param>
 
 # FAQ
 1. I get an error opening the solr url. I get the following error "HTTP Status 500 - {msg=SolrCore 'collection1' is not available due to init failure"
