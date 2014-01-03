@@ -17,6 +17,7 @@ The release contains:
 
 ----
 * You have to [[set the data directory |  data-directory]]
+* For using Solr follow the instructions [[here | Use-solr-for-searching]]
 
 === 1. Install Java,Tomcat and a database ===
 Install:
