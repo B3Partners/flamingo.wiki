@@ -6,7 +6,7 @@
   1. Replace the directory in which the war file resides
   1. Symlink from ${catalina.base}/conf/Catalina/localhost/solr.xml to the xml file
 1. Start solr
-1. Shield solr from the outside world. You can use apache webserver for example, using [[ this | apacheConfigShieldSolr]] configuration.
+1. Shield solr from the outside world. You can use apache webserver for example, using [[ this | apacheConfigShieldSolr]] configuration. (Perhaps this doesn't work: TODO)
 
 ad 1.: Defining the context variables in web.xml
 >     <context-param>
