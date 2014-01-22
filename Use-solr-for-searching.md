@@ -27,7 +27,7 @@ ad 1.: Defining the context variables in web.xml
 >      <context-param>
 >         <description>
 >             Configure at which interval in minutes the solr indexing job should be run.
->             Comment out this parameter or set to -1 to disable.
+>             Comment out this parameter or set to -1 to disable. See http://en.wikipedia.org/wiki/Cron.
 >         </description>
 >         <param-name>flamingo.solr.schedule</param-name>
 >         <param-value>0 10 * 1 * *</param-value>
@@ -40,12 +40,13 @@ ad 1.: Defining the context variables in web.xml
 >        <param-value>http://localhost:8084/solr/</param-value>
 >      </context-param>
 
-ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina/<sites-instance>/viewe(-admin).xml or in server.xml
+ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina/<sites-instance>/viewe(-admin).xml or in server.xml. For scheduling see: [http://en.wikipedia.org/wiki/Cron]
 
 >
 >       <Parameter name="flamingo.data.dir" value="/opt/flamingo_data" override="false"/>
 >       <Parameter name="flamingo.solr.url" value="http://webkaart.b3p.nl/solr/" override="false"/>
 >       <Parameter name="flamingo.solr.schedule" value="0 1 * ? * *" override="false"/>
+>       <Parameter name="flamingo.solr.setup" value="true" override="false"/>
 >
 
 # FAQ
