@@ -1,5 +1,5 @@
 # Installation
-1. Set up the viewer admin for setting up the configuration for solr. See ad 1. and ad. 2. Seting the contextvariables
+1. Set up the viewer-admin and viewer for setting up the configuration for solr. See ad 1. and ad. 2. Seting the contextvariables
 1. Start the viewer-admin
 1. Drop the solr war in a directory (we recommend the flamingo data directory)
 1. Link to the war via [[ this | Solr-tomcat.xml ]] xml file. 
@@ -40,7 +40,7 @@ ad 1.: Defining the context variables in web.xml
 >        <param-value>http://localhost:8084/solr/</param-value>
 >      </context-param>
 
-ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina/<sites-instance>/viewe(-admin).xml or in server.xml. For scheduling see: [http://en.wikipedia.org/wiki/Cron]
+ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina/<sites-instance>/viewe(-admin).xml or in server.xml. For scheduling see: [http://en.wikipedia.org/wiki/Cron]. Set flamingo.solr.setup to true in the viewer-admin.xml, and to false in viewer.xml.
 
 >
 >       <Parameter name="flamingo.data.dir" value="/opt/flamingo_data" override="false"/>
@@ -54,6 +54,8 @@ ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina
  1. Answer: Stop the solr webapp from the manager, Start the viewer-admin, start the solr webapp. The viewer-admin sets variables needed for solr. Alternatively, you could set a variable in the JvM point to the datadirectory. The viewer-admin sets this variable, which - under normal circumstances - should suffice.However, when you restart tomcat often, this might be causing some trouble. This might also occur when you have deployed your solr instance in a different tomcat.
 Edit the file bin/setclasspath.sh under the root of the Tomcat installation. Specify the solr.solr.home system property by setting the CATALINA_OPTS variable: 
  `CATALINA_OPTS="-Dsolr.solr.home=<flamingo_datadirectory>/.solr" `
+1. There is no viewer(-admin).xml in conf/Catalina/<instance>/ 
+  1. Since tomcat 7 the defaultvalue for copyXML (responsible for copying the context.xml to that folder) is set to false. You can change this in Catalina/conf/server.xml, and then at <Host>, change it (or type it if it isn't already there) to true.
 
 
 # How to use
