@@ -33,13 +33,15 @@ In the layoutmanager select the layout of the application:
 }
 }}}
 
-Marge rondom 15px 14px, 
-Achtergrondkleur #a1a8bc
+Marge rondom 15px 14px,  \\
+Achtergrondkleur #a1a8bc \\
 This makes the toolbar to resize automatically to the minimum size needed for the tools. Also, it makes the buttons in the leftbar less rounded to look nicer with this design.
 
 **Second:**
-In the layout of the top menu:
-Top menu: Hoogte 0px (must be set, cannot be empty), Achtergrondkleur #E3E4E4
+In the layout of the top menu: \\
+Top menu: Hoogte 0px (must be set, cannot be empty), \\
+ Achtergrondkleur #E3E4E4
 
 **Third:**
+Change all the colors above to the preferred ones.
 Layout setting: 
