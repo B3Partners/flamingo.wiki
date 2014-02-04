@@ -1,5 +1,5 @@
 # Installation
-1. Set up the viewer-admin and viewer for setting up the configuration for solr. See ad 1. and ad. 2. Seting the contextvariables
+1. Set up the viewer-admin and viewer for setting up the configuration for solr. See ad 1, ad. 2 and ad 3. Seting the contextvariables
 1. Start the viewer-admin
 1. Drop the solr war in a directory (we recommend the flamingo data directory)
 1. Link to the war via [[ this | Solr-tomcat.xml ]] xml file. 
@@ -40,7 +40,7 @@ ad 1.: Defining the context variables in web.xml
 >        <param-value>http://localhost:8084/solr/</param-value>
 >      </context-param>
 
-ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina/<sites-instance>/viewe(-admin).xml or in server.xml. For scheduling see: [http://en.wikipedia.org/wiki/Cron]. Set flamingo.solr.setup to true in the viewer-admin.xml, and to false in viewer.xml.
+ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina/<sites-instance>/viewe(-admin).xml. For scheduling see: [http://en.wikipedia.org/wiki/Cron]. Set flamingo.solr.setup to true in the viewer-admin.xml, and to false in viewer.xml.
 
 >
 >       <Parameter name="flamingo.data.dir" value="/opt/flamingo_data" override="false"/>
@@ -48,6 +48,22 @@ ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina
 >       <Parameter name="flamingo.solr.schedule" value="0 1 * ? * *" override="false"/>
 >       <Parameter name="flamingo.solr.setup" value="true" override="false"/>
 >
+
+ad 3: 
+Under <Host> add the following:
+>       <Context path="/viewer-admin">
+>              <Parameter name="flamingo.data.dir" value="/opt/flamingo_data" override="false"/>
+>              <Parameter name="flamingo.solr.url" value="http://webkaart.b3p.nl/solr/" override="false"/>
+>              <Parameter name="flamingo.solr.schedule" value="0 1 * ? * *" override="false"/>
+>              <Parameter name="flamingo.solr.setup" value="true" override="false"/>
+>       </Context>
+>       <Context path="/viewer">
+>              <Parameter name="flamingo.data.dir" value="/opt/flamingo_data" override="false"/>
+>              <Parameter name="flamingo.solr.url" value="http://webkaart.b3p.nl/solr/" override="false"/>
+>              <Parameter name="flamingo.solr.schedule" value="0 1 * ? * *" override="false"/>
+>              <Parameter name="flamingo.solr.setup" value="false" override="false"/>
+>       </Context>
+
 
 # FAQ
 1. I get an error opening the solr url. I get the following error "HTTP Status 500 - {msg=SolrCore 'collection1' is not available due to init failure"
