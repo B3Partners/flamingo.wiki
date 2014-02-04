@@ -49,8 +49,8 @@ ad 2: Configuring the context parameters in context.xml, in Tomcat/conf/Catalina
 >       <Parameter name="flamingo.solr.setup" value="true" override="false"/>
 >
 
-ad 3: 
-Under <Host> add the following:
+ad 3: For configuration of the variables in server.xml do the following: \\
+Under the _Host_ node add the following:
 >       <Context path="/viewer-admin">
 >              <Parameter name="flamingo.data.dir" value="/opt/flamingo_data" override="false"/>
 >              <Parameter name="flamingo.solr.url" value="http://webkaart.b3p.nl/solr/" override="false"/>
