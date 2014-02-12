@@ -8,7 +8,7 @@
 1. Start solr
 1. Shield solr from the outside world. You can use apache webserver for example, using [[ this | apacheConfigShieldSolr]] configuration. (Perhaps this doesn't work: TODO)
 
-Extra reference (in dutch): thanks to the Province of Groningen. [[Here is how they installed it | groningenInstallDoc]].
+Extra reference (in dutch): thanks to the Province of Groningen. [[Here is how they installed it | http://files.b3p.nl/flamingo/HL_SOLR.doc]].
 
 ad 1.: Defining the context variables in web.xml
 >     <context-param>
