@@ -20,3 +20,4 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[SLD support for Flamingo | http://svn.flamingo-mc.org/trac/wiki/SLD_Support_en]] (also available in [[Dutch | http://svn.flamingo-mc.org/trac/wiki/SLD_Support_en]])
 * [[Search configuration | SearchConfiguration]]
 * [[Rounded corners toolbar | Rounded-Corners-Toolbar]]
+* [[Give the map a border | mapBorder ]]
