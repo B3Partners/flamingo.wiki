@@ -2,7 +2,7 @@
 Available since 4.4.0.\\
 
 **First:** \\
-In the layoutmanager select the layout of the application:
+In the layoutmanager select the layout of the application and paste the css code below in the textarea "Extra css-code":
 {{{
 /* Create top-left border-radius */
 #wrapper > div {
