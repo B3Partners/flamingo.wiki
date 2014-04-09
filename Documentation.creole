@@ -21,3 +21,4 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[Search configuration | SearchConfiguration]]
 * [[Rounded corners toolbar | Rounded-Corners-Toolbar]]
 * [[Give the map a border | mapBorder ]]
+* [[Make a login link | loginFlamingoViewer ]]
