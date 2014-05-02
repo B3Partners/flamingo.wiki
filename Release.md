@@ -45,3 +45,5 @@ How to make a release.
 * Publish the release.
 
 * Mail the mailing list
+
+* Close the milestone
