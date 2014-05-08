@@ -14,18 +14,22 @@ The modules which are affected by these changes are split in the viewer and view
 2. A backend for retrieving the data for it's configured attribute sources
 3. Hooking the new component to the get feature info event
 
-The creation of the graph is done by the JS/CSS framework ExtJS, which we already used, so this doesn't introduce any other dependencies.
+The creation of the graph is done by the JS/CSS framework ExtJS, which we already use, so this doesn't introduce any other dependencies. Other frameworks were considered (like D3, charts.js, highcharts). They were or too complex (the requested functionality is a "simple" graph), too bulky (large files, large configurations) or didn't meet our specs.
 
 ### Viewer-admin  
 A new component with a configuration page. Just like any other component.
 You can configure multiple graphs in a application. Each graph consist of a layer which has a attributesource configured. Then you define one x-axis and multiple y-axis attributes, and a graph-type (line, horizontal bar, vertical bar). The y-axis can be either a direct attribute (example 1), or a linked attribute via relate (example 2):
+
 **Example 1**
+
 Layer with configured attributesource which has the following attributes:
 Name: x-axis
 Population 0 -14 yrs:  y-axis
 Population 14 - 25 yrs: y-axis
 This can be used for a bar chart for the population (split by age) of each region
+
 **Example 2**
+
 Layer configured with an attributesource which has a linked attributesource:
 Attributesource 1 (region):
 Id
