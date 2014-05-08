@@ -18,6 +18,26 @@ The creation of the graph is done by the JS/CSS framework ExtJS, which we alread
 
 ### Viewer-admin  
 A new component with a configuration page. Just like any other component.
+You can configure multiple graphs in a application. Each graph consist of a layer which has a attributesource configured. Then you define one x-axis and multiple y-axis attributes, and a graph-type (line, horizontal bar, vertical bar). The y-axis can be either a direct attribute (example 1), or a linked attribute via relate (example 2):
+**Example 1**
+Layer with configured attributesource which has the following attributes:
+Name: x-axis
+Population 0 -14 yrs:  y-axis
+Population 14 - 25 yrs: y-axis
+This can be used for a bar chart for the population (split by age) of each region
+**Example 2**
+Layer configured with an attributesource which has a linked attributesource:
+Attributesource 1 (region):
+Id
+Name
+
+Attributesource 2 (population):
+fk (linked to attributesource 1 id)
+year
+population
+This can be used to configure a line chart which pops up when clicked on a region which displays a line chart of the population per year.
+
+
 
 ## Backwards compatibility
 We foresee no incompatibility with older version. All the old configurations will be kept and remain functional.  
