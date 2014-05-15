@@ -23,7 +23,7 @@ In the component configuration, configure the following:
 1. Choose the type of chart (currently line, vertical bar and horizontal bar)
 1. Configure the layer (municipality)
 1. Choose the x-axis: for example the neighbourhood name
-1. Choose multiple y-axis: for example the neighbourhood population
+1. Choose multiple y-axis: for example the neighbourhood population. This must currently always be an attribute from the related featuretype (neighbourhoods)
 1. Save the configuration
 1. Save the application
 
@@ -37,7 +37,20 @@ In the component configuration, configure the following:
 # What is possible
 
 ## Multiple graphs
+You can configure multiple graphs: each graph will be drawn in a tab. This way you can visualize your the same data in different styles, or different data in different styles, or the different data in the same style, or ... well, you probably get it by now.  
+You can do this by clicking multiple times on the "Grafiekconfiguratie toevoegen" button. You will see a configuration option for each graph.
+
 ## Multiple series
+You can display multiple columns in one graph! For example, per neighbourhood you can show a bar graph of the population differentiated to age (a bar for each age category). This can be done by selecting multiple y-axes in one graph.
+
 ## Multiple types
+There are currently 3 types of graphs supported:
+* Bar vertical
+* Bar horizontal
+* Line
 
 # The future
+Some ideas which are not yet implemented:
+* More types of graphs
+* Configuration of the colors used by the graphs
+* 
