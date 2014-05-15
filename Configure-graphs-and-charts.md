@@ -49,6 +49,14 @@ There are currently 3 types of graphs supported:
 * Bar horizontal
 * Line
 
+# Extra functionality
+
+## Legend
+You can switch off series (the y-axes) by clicking on the legend.
+
+## Tooltips
+By hovering over the graph, you get a tooltip with the value and the x-axis.
+
 # The future
 Some ideas which are not yet implemented:
 * More types of graphs
