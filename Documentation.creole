@@ -22,4 +22,4 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[Rounded corners toolbar | Rounded-Corners-Toolbar]]
 * [[Give the map a border | mapBorder ]]
 * [[Make a login link | loginFlamingoViewer ]]
-* [[Graphs and charts | configureGraphs]]
+* [[Graphs and charts | Configure-graphs-and-charts]]
