@@ -25,6 +25,6 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[Graphs and charts | Configure-graphs-and-charts]]
 * [[viewer-admin tutorial | https://sites.google.com/site/wikiflamingo/home ]] (Dutch): Made by André Weijmer of Province Overijssel
 * [[ Geoserver tutorial |source.b3p.nl/Flamingo4/Documentation/prvGLD%20GeoServer%20v1.docx ]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
-* [[Applicatie tutorial|source.b3p.nl/Flamingo4/Documentation/prvGLD%20Flamingo%20nieuwe%20Webmap%20v1.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
-* [[FME2PostGIS tutorial|source.b3p.nl/Flamingo4/Documentation/prvGLD%20FME2postgis.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
+* [[Applicatie tutorial | source.b3p.nl/Flamingo4/Documentation/prvGLD%20Flamingo%20nieuwe%20Webmap%20v1.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
+* [[FME2PostGIS tutorial | source.b3p.nl/Flamingo4/Documentation/prvGLD%20FME2postgis.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Hoe om te gaan met een schemaupdate in DB|source.b3p.nl/Flamingo4/Documentation/prvGLD%20Flamingo%20FC%20vervangen%20in%2509postgis%20met%20gewijzigd%20schema.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
