@@ -22,9 +22,9 @@ The release contains:
 === 1. Install Java,Tomcat and a database ===
 Install:
 * Java (JDK 1.6 or newer)
-* Tomcat (6 or newer)
+* Tomcat (6 or newer): [[http://tomcat.apache.org/tomcat-7.0-doc/setup.html|Docs]]
 * A database, currently supported
- ** Postgres (8.4 or newer)
+ ** Postgres (8.4 or newer) [[https://wiki.postgresql.org/wiki/Detailed_installation_guides|Docs]]
  ** Oracle (10g or newer)
  ** MSSQL (2000 or higher)
 
