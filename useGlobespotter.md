@@ -29,7 +29,7 @@ The settings should be fairly self explanatory. The important parts are linking 
 # Action!
 Now when clicking on the map at the location of a cyclorama picture, a popup will appear with the appropriate picture.
 
-[Example](http://files.b3p.nl/flamingo/documentation/Cyclorama6.png)
+![Example](http://files.b3p.nl/flamingo/documentation/Cyclorama6.png)
 
 When clicking on a point where multiple points reside, a window with all the features will popup. A double click one the item will open that picture.
 
