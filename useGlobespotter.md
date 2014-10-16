@@ -1,0 +1,26 @@
+# Prerequisites
+For the globespotter to work, one must posses a key: a .pfx file with an account. These can be obtained via cyclomedia.
+
+# Add you key(s)
+In the menu, when hovering over "Bronnen", choose cyclorama.
+![Add keys](http://files.b3p.nl/flamingo/documentation/Cyclorama1.png)
+In here, put your account information and upload your .pfx file.
+![Add keys](http://files.b3p.nl/flamingo/documentation/Cyclorama2.png)
+
+# Add a service
+For this to work, you must have a WMS service with a linked "Attribuutbron" (probably a WFS). This services must serve the locations and the corresponding imageId's of the cyclorama pictures.
+Add this service to the trees.
+
+# Add and configure the component
+In the workbench you can find the cyclorama component. It's located at the "Component" panel:
+![Add keys](http://files.b3p.nl/flamingo/documentation/Cyclorama3.png)
+Add it to the map region.
+Press the wrench symbol of the "Cyclorama foto's" component to configure it.
+![Add keys](http://files.b3p.nl/flamingo/documentation/Cyclorama4.png)
+The settings should be fairly self explanatory. The important parts are linking the correct layer ("Laag"), the uploaded key ("Key (PFX bestand)") and the imageId ("Foto id attribuut"). 
+
+# Action!
+Now when clicking on the map at the location of a cyclorama picture, a popup will appear with the appropriate picture.
+(http://files.b3p.nl/flamingo/documentation/Cyclorama6.png)
+When clicking on a point where multiple points reside, a window with all the features will popup. A double click one the item will open that picture.
+
