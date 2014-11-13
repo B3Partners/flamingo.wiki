@@ -10,7 +10,7 @@ Here are some useful links:
 *[[Get involved | GetInvolved]]
 *[[Mailing lists | MailingLists]]
 *[[About Flamingo 4|About]]
-
+*[[Code of Conduct | http://files.b3p.nl/flamingo/Huishoudelijk%20Reglement%20Flamingo%20Community.pdf]]
 === Future development ===
 
 *[[Roadmap | http://github.com/flamingo-geocms/flamingo/issues/milestones]]
