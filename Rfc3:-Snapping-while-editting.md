@@ -1,3 +1,5 @@
+A snapping control was added in [PR 343](https://github.com/flamingo-geocms/flamingo/pull/343)
+
 # Overview
 While editting a feature (creating a new one, of editing an existing feature) it is sometimes hard to place the vertices at the correct location. This proposal describes a possible aid to this problem.
 This problem can be augmented when there are supporting features, to which the current vertex can be snapped.
