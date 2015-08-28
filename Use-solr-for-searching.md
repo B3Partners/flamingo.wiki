@@ -3,9 +3,10 @@
 1. Start the viewer-admin
 1. Drop the solr war in a directory (we recommend the flamingo data directory)
 1. Link to the war via [[ this | Solr-tomcat.xml ]] xml file. 
-  1. Replace the directory in which the war file resides
+  1. Change the `docBase` directory to which the war file resides
+  1. Update and activate the `Environment` element in the solr.xml for `solr/home` to point to the data directory, eg. `/opt/flamingo_data/.solr`
   1. Copy (or symlink) from ${catalina.base}/conf/Catalina/localhost/solr.xml to the xml file
-1. Start solr
+1. Start solr from the Tomcat admin interface (unless you have auto-deploy enabled)
 1. Shield solr from the outside world. You can use apache webserver for example, using [[ this | apacheConfigShieldSolr]] configuration. (Perhaps this doesn't work: TODO)
 
 Extra reference (in dutch): thanks to the Province of Groningen. [[Here is how they installed it | http://files.b3p.nl/flamingo/HL_SOLR.doc]].
