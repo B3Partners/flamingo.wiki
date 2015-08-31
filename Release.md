@@ -1,49 +1,39 @@
-How to make a release.
+#How to make a release.
 
 * Make sure your local repo is up to date
-`git checkout master`
+
+`git checkout master` 
 
 `git pull --rebase`
-* Create branch for tag
-`git checkout -b release/v4.3.1`
-* Push naar origin
-`git push origin release/v4.3.1`
-* Change the version number in the pom.xml files (update the number and remove 'snapshot')
 
-`gedit pom.xml */pom.xml`
+## Close the milestone
 
-`git commit *pom.xml`
+On github check the issues and milestones, move any un-fixed issues to the next milestone, close the milestone.
 
-`git push` 
+## Prepare the release
 
-* create tag
-`git tag -f -a v4.3.1 `
+below is an example for non-interactive use, see the [release:prepare](https://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-release.html) example and the [full documentation](https://maven.apache.org/maven-release/maven-release-plugin/prepare-mojo.html) for all the details
 
-`git checkout v4.3.1`
-(negeer de melding over 'detached head state', je kan hier niks committen)
+`mvn release:prepare -U -DautoVersionSubmodules=true -DdevelopmentVersion=4.5.6-SNAPSHOT -DreleaseVersion=4.5.6-rc1 -Dtag=v4.5.6-rc1`
 
-`git push origin v4.3.1`
+You can add `-l rel-prepare.log` to create a logfile, you can add `-DdryRun=true` to see what will happen.
 
-* Checkout master and change the version in the pom.xml with -SNAPSHOT (for example: 4.3.1-SNAPSHOT)
+**Note** you will need an active or cached GIT+SSH connection to the repository to push the tag
 
-`git checkout master`
+## Build release
 
-`gedit pom.xml */pom.xml`
+Directly after prpeparing the release you should perform the release; thi swil lbuild and upload the artifacts into the [B3Partners Maven repository](http://repo.b3p.nl/nexus/).
 
-`git commit *pom.xml`
-* Push master
-`git push`
+`mvn release:perform`
 
-* build release
-`git checkout release/v4.3.1`
-`mvn clean install`
+You can add ` -l rel-perform.log` to create a logfile.
+
+## Publish the release on Github
 
 * Go to github, klik on the releases link. At the top there is a non release tag. Edit the Tag and add some text
 
-* Rename the builded war's (remove the version number) and drop them in the upload box.
+* Rename the built war's that can be found in `./flamingo/viewer/target/` and `./flamingo/viewer-admin/target/` (remove the version number) and drop them in the upload box.
 
-* Publish the release.
+* Publish the release by pressing the button.
 
 * Mail the mailing list
-
-* Close the milestone
