@@ -16,13 +16,18 @@ below is an example for non-interactive use, see the [release:prepare](https://m
 
 `mvn release:prepare -U -DautoVersionSubmodules=true -DdevelopmentVersion=4.5.6-SNAPSHOT -DreleaseVersion=4.5.6-rc1 -Dtag=v4.5.6-rc1`
 
+
+-DdevelopmentVersion: This will be the next development version
+-DreleaseVersion=4.5.6-rc1: This is the version number which will be released
+-Dtag=v4.5.6-rc1: The tagname
+
 You can add `-l rel-prepare.log` to create a logfile, you can add `-DdryRun=true` to see what will happen.
 
 **Note** you will need an active or cached GIT+SSH connection to the repository to push the tag
 
 ## Build release
 
-Directly after prpeparing the release you should perform the release; thi swil lbuild and upload the artifacts into the [B3Partners Maven repository](http://repo.b3p.nl/nexus/).
+Directly after prpeparing the release you should perform the release; this will build and upload the artifacts into the [B3Partners Maven repository](http://repo.b3p.nl/nexus/).
 
 `mvn release:perform`
 
