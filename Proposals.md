@@ -4,5 +4,6 @@ Here you can find proposals to vote for:
 2. [[Graph component | Rfc2:-Graph-component]] 06-05-2014
 3. [[Edit functionality: Snap tool |Rfc3:-Snapping-while-editting]] 7-11-2014
 4. [[Report functionality |Rfc4:-Make-reports-with-flamingo]] 11-11-2014
-
+5. [[Startkaartbeeld per mashup|Rfc5:-startkaartbeeld-per-mashup]]
+6. [[Motherapplication updates mashup components|Rfc6:Motherapplication-updates-mashup-components]]
 [Template proposals](templateProposals)
