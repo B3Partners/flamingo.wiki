@@ -52,6 +52,4 @@ User should be advised to create a backup when upgrading.
 * Selected Content Caches
 * updating of layerids of components
 
-## Reference to code
-
 # Voting history
