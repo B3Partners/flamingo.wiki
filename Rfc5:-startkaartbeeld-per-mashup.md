@@ -23,20 +23,21 @@ The viewer will need to generate a tree (SelectedContent) according to the Booms
 ### Database
 **Adjust tables**
   
-application_layer:  
-remove selected_index and checked   
-level_:  
+_application_layer:_  
+remove selected_index and checked  
+   
+_level__:  
 remove selected_index
 
 **Add tables**  
-startmap_level
+_startmap_level_
 
     level
     application
     selected_index
     checked 
 
-startmap_layer
+_startmap_layer_
 
     application
     application_layer
