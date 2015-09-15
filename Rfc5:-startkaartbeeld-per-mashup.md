@@ -44,6 +44,7 @@ _startmap_layer_
     selected_index
     checked
 
+adjust named queries
 
 ## Backwards compatibility
 This change has quite some impact on existing installations with mashups. When implementing, there should be taken extra care when creating database scripts for transitioning to the new database model. 
@@ -52,5 +53,5 @@ User should be advised to create a backup when upgrading.
 ## Things to keep in mind
 * Selected Content Caches
 * updating of layerids of components
-
+* Unit tests
 # Voting history
