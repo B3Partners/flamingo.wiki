@@ -54,4 +54,7 @@ User should be advised to create a backup when upgrading.
 * Selected Content Caches
 * updating of layerids of components
 * Unit tests
+    * Test SelectedContent generation
+    * Cache dirty, new selectedcontent retrieved
+
 # Voting history
