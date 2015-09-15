@@ -24,7 +24,7 @@ The viewer will need to generate a tree (SelectedContent) according to the Booms
 **Adjust tables**
   
 application_layer:  
-remove selected_index and checked 
+remove selected_index and checked   
 level_:  
 remove selected_index
 
