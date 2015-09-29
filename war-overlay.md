@@ -1,20 +1,18 @@
-Work in progress, currently difficult, but watch [PR 386](https://github.com/flamingo-geocms/flamingo/pull/386) for the status of this.
-
-
 A [war overlay](https://maven.apache.org/plugins/maven-war-plugin/overlays.html) is a means to extend and build upon a Maven war artifact.
 
-Flamingo artifacts are published in the [B3Partners repository manager](http://repo.b3p.nl/nexus/) so tuo use any artifacts from that server add the following to the `<repositories>` element of your projects pom.
+Flamingo artifacts are published in the [B3Partners repository manager](http://repo.b3p.nl/nexus/) so to use any artifacts from that server add the following to the `<repositories>` element of your project pom.
 
 ```xml
-<repositories>
+    <repositories>
         <repository>
-            <id>releases</id>
-            <name>Releases hosted by B3Partners</name>
-            <url>http://repo.b3p.nl/nexus/content/repositories/releases/</url>
+            <id>b3p</id>
+            <name>Releases and snapshots hosted by B3Partners</name>
+            <url>http://repo.b3p.nl/nexus/content/groups/public/</url>
             <snapshots>
-                <enabled>false</enabled>
+                <enabled>true</enabled>
             </snapshots>
         </repository>
+
 ```
 
 You can then inherit from the `viewer` artifact as follows:
@@ -39,3 +37,7 @@ You can then inherit from the `viewer` artifact as follows:
 ```
 
 If you just want to create a custom viewer war with some things like [third party components](Use-3rd-party-components) you only need the `viewer` war, if you also want to inherit from the java code you will also need the `-classes` artifact of the war.
+
+You can also inherit from the viewer-admin ofcourse.
+
+For an example see: https://github.com/B3Partners/flamingo-ibis/
