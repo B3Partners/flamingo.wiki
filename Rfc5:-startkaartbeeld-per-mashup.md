@@ -16,7 +16,7 @@ The modules which are affected by these changes are split in the viewer, viewer-
 The viewer will need to generate a tree (SelectedContent) according to the Boomstructuur met Kaarten of the motherapplication and the Startkaartbeeld of the mashup.
 
 ### Viewer-admin  
-* The message in the Startkaartbeeld page should be remove and the startkaartbeeld should be displayed.
+* The message in the Startkaartbeeld page should be removed and the startkaartbeeld should be displayed.
 * When setting SelectedContentCaches dirty, check if that is still valid for the mashups
 * When creating a mashup, take the updating of the layerids into account
 
@@ -35,7 +35,6 @@ _startmap_level_
     level
     application
     selected_index
-    checked 
 
 _startmap_layer_
 
