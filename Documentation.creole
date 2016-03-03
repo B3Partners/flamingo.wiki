@@ -31,3 +31,4 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[FME2PostGIS tutorial | http://source.b3p.nl/Flamingo4/Documentation/prvGLD_FME2postgis.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Hoe om te gaan met een schemaupdate in DB|http://source.b3p.nl/Flamingo4/Documentation/prvGLD_Flamingo_FC_vervangen_in_postgis_met_gewijzigd_schema.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Mail configuration | MailConfiguration]] How to configure the settings for mailing (used for printing and monitoring of services)
+* [[Manual for the editcomponent | http://source.b3p.nl/Flamingo4/Documentation/Handleiding Edittool.pdf]] How to configure the editcomponent (dutch)
