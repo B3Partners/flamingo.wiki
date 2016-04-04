@@ -14,6 +14,8 @@
 * [[SimpleConfigConvertor]] convert config xml from 3.x to 4.x
 * [[Release]] How to make a release
 * [[Developer corner]]
+* [[Service Usage Matrix]]
+
 == User guides ==
 
 In the viewer-admin application click on the question mark item to open the manual. Additional guides are listed here:
