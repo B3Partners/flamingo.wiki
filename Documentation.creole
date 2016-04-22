@@ -27,7 +27,7 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[Make a login link | loginFlamingoViewer ]]
 * [[Graphs and charts | Configure-graphs-and-charts]]
 * [[Use cyclomedia globespotter | useGlobespotter ]]
-* [[Secury an application | secury-application]]
+* [[Secure an application | secure-application]]
 * [[viewer-admin tutorial | https://sites.google.com/site/wikiflamingo/home ]] (Dutch): Made by André Weijmer of Province Overijssel
 * [[ Geoserver tutorial | http://source.b3p.nl/Flamingo4/Documentation/prvGLD_GeoServer_v1.docx ]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Applicatie tutorial | http://source.b3p.nl/Flamingo4/Documentation/prvGLD_Flamingo_nieuwe_Webmap_v1.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
