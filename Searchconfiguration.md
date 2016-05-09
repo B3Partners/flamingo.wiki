@@ -3,7 +3,7 @@ When opening the application, one can utilize the search configuration via the u
 The id <searchConfigurationId> can be found in the viewer-admin -> Layoutmanager -> configuration of the Search component. There, below "Gebruik alleen via url", the Id is visible. It is not adjustable, but you can use it for referencing the correct <searchConfigId>.
 All searchEntries can be used via the url.
 
-Voorbeeld: http://klantx.b3p.nl/viewer/app/Bedrijventerreinen/v1?search=search2:170272
+Example: http://klantx.b3p.nl/viewer/app/Businessareas/v1?search=search2:123456
 
 # Solr Configuration
 ToDo
