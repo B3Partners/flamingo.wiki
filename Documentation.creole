@@ -37,3 +37,4 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[How to configure the edit component | http://source.b3p.nl/Flamingo4/Documentation/Handleiding Edittool.pdf]]  (dutch)
 * [[How to configure Globespotter in Flamingo4 (detailed) | http://source.b3p.nl/Flamingo4/Documentation/Handleiding globespotter.pdf]] (dutch)
 * [[How to configure the search component in Flamingo4 | http://source.b3p.nl/Flamingo4/Documentation/Handleiding Zoekercomponent in Flamingo4.pdf]] (dutch)
+* [[HTTPS required while using geoloaction in Chrome 50 | fla4-chrome50-https-geolocation]]
