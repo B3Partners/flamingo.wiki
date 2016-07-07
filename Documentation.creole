@@ -29,8 +29,8 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[Use cyclomedia globespotter | useGlobespotter ]]
 * [[Secure an application | secure-application]]
 * [[viewer-admin tutorial | https://sites.google.com/site/wikiflamingo/home ]] (Dutch): Made by André Weijmer of Province Overijssel
-* [[ Geoserver tutorial | http://source.b3p.nl/Flamingo4/Documentation/prvGLD_GeoServer_v1.docx ]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
-* [[Applicatie tutorial | http://source.b3p.nl/Flamingo4/Documentation/prvGLD_Flamingo_nieuwe_Webmap_v1.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
+* [[ Geoserver tutorial | http://source.b3partners.nl/Flamingo4/Documentation/prvGLD_GeoServer_v1.docx ]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
+* [[Applicatie tutorial | http://source.b3partners.nl/Flamingo4/Documentation/prvGLD_Flamingo_nieuwe_Webmap_v1.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[FME2PostGIS tutorial | http://source.b3partners.nl/Flamingo4/Documentation/prvGLD_FME2postgis.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Hoe om te gaan met een schemaupdate in DB|http://source.b3partners.nl/Flamingo4/Documentation/prvGLD_Flamingo_FC_vervangen_in_postgis_met_gewijzigd_schema.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Mail configuration | MailConfiguration]] How to configure the settings for mailing (used for printing and monitoring of services)
