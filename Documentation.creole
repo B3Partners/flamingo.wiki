@@ -40,3 +40,5 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[How to configure the search component in Flamingo4 | http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Zoekercomponent in Flamingo4.pdf]] (dutch)
 * [[How to use PDOK BGT layers in Flamingo4]] (dutch)
 * [[HTTPS required while using geolocation in Chrome 50 | fla4-chrome50-https-geolocation]]
+* [[How to configure the overview (overzichtskaart) component in Flamingo4 | http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Flamingo4 Overzichtskaart.pdf]] (dutch)
+* [[How to configure the LayerSwitch component in Flamingo4 | http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Flamingo4 LayerSwitch.pdf]] (dutch)
