@@ -32,3 +32,9 @@ For example:
 ```json
 {"name": "The name", "tooltip": "Tool tip", "happy": "Are you happy"}
 ```
+
+## validation
+You should use a validation tool to (in versions up to 4.7.4 Flamingo tried to do some validation and error handling itself, but this code has been removed)
+Some online tools you can use:
+  - http://pro.jsonlint.com/ (will also format the file)
+  - http://jsonlint.com/
