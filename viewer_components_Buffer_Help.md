@@ -57,6 +57,21 @@ Pad naar icoon dat in de titelbalk van de popup wordt getoond.
 
 <td>
 
+Tooltip
+
+</td>
+
+<td>
+
+Tekst die getoond wordt indien met muis boven de knop wordt stilgestaan.
+
+</td>
+
+</tr>
+<tr>
+
+<td>
+
 Label
 
 </td>
@@ -70,21 +85,6 @@ Tekst die onder de button komt te staan.
 </tr>
 
 
-<tr>
-
-<td>
-
-Tooltip
-
-</td>
-
-<td>
-
-Tekst die getoond wordt indien met muis boven de knop wordt stilgestaan.
-
-</td>
-
-</tr>
 
 <tr>
 
