@@ -24,8 +24,10 @@ We foresee no incompatibility issues with older versions. All the old configurat
 
 ## Implementation
 
+implementation started in [PR #675](https://github.com/flamingo-geocms/flamingo/pull/675)
+
 ### naming convention
-The following naming convention should be used for pages: package_class.md` dots in the package name should be replaced with underscores.
+The following naming convention should be used for pages: `package_class.md` dots in the package name should be replaced with underscores.
 
 For example the GoogleNavigation tool (`viewer.components.tools.GoogleNavigation`) will have a help page at: `<wiki-url>/viewer_components_tools_GoogleNavigation_Help` (file viewer_components_tools_GoogleNavigation_Help.md in the wiki )
 
