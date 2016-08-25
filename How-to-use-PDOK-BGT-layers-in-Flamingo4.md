@@ -55,4 +55,4 @@ B3Partners heeft een server die WMTS met MapProxy omzet naar WMS-C en TMS. Confi
 | http://mapproxy.b3p.nl/tms/1.0.0/bgtlijngericht/EPSG28992 | 3440.64 t/m 0.0525 | 0.84 (level 12)
 | http://mapproxy.b3p.nl/tms/1.0.0/bgtachtergrond/EPSG28992 | 3440.64 t/m 0.0525 | 0.84 (level 12)
 | http://mapproxy.b3p.nl/tms/1.0.0/bgtomtrekgericht/EPSG28992 | 3440.64 t/m 0.0525 | 0.84 (level 12)
-
+| http://mapproxy.b3p.nl/tms/1.0.0/brt_bgt_combi/EPSG28992 | 3440.64 t/m 0.0525 | 0.84 (level 12)
