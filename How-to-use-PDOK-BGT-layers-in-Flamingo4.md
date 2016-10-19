@@ -26,6 +26,10 @@ Gebruik de volgende parameters om deze (bgtachtergrond) in Flamingo te laden:
 
 NB. anders dan de WMTS biedt TMS geen feature info
 
+**Naamsvermelding**
+
+Let op! Configureer na het inladen van de service de naamsvermelding naar Kadaster op de kaartlaag onder de service.
+
 # Gebruik B3P MapProxy
 
 B3Partners heeft een server die WMTS met MapProxy omzet naar WMS-C en TMS. Configureer als volgt:
