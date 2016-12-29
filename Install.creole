@@ -7,7 +7,7 @@ Download the version of Flamingo of your choice. If you're uncertain which versi
 
 The release contains:
 * 2 .war-files
- ** viewer-admin.war: The administrative application. 
+ ** viewer-admin.war: The administrative application.
  ** viewer.war: The viewer application
 
 **When the version of Flamingo is 4.3 or later, only 2 war files are zipped. The following is not zipped any more.**
@@ -28,15 +28,15 @@ Install:
  ** Oracle (10g or newer)
  ** MSSQL (2000 or higher)
 
-**Note**: if you plan on using TLS secured services that use a signing party that is not recognized by the Java runtime (such as any service signed with a [PKIOverheid Certificaten](https://cert.pkioverheid.nl/cert-pkioverheid-nl.htm) provided by Logius for example PDOK https services) now would be a good time to install the required siging certificate. If you don't you may run into error with messages like: @javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target@
+**Note**: if you plan on using TLS secured services that use a signing party that is not recognized by the Java runtime (such as any service signed with a [PKIOverheid Certificaten|https://cert.pkioverheid.nl/cert-pkioverheid-nl.htm]] provided by Logius for example PDOK https services) now would be a good time to install the required siging certificate. If you don't you may run into error with messages like: @javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target@
 
-Example commands to retrieve the certificate and install it in the store are show below. 
+Example commands to retrieve the certificate and install it in the store are show below.
 ```
 cd /tmp
 wget http://cert.pkioverheid.nl/RootCA-G2.cer
 keytool -importcert -file RootCA-G2.cer -alias "Staat der Nederlanden Root CA G2" -keystore /usr/lib/jvm/java-8-oracle/jre/lib/security/cacerts
 ```
-The default password of the java certificate store is @changeit@ also this certificate needs to be re-installed after updating the java runtime. For reasons why this situation is as it is please see the following:
+The default password of the java certificate store is {{{changeit}}} also this certificate needs to be re-installed after updating the java runtime. For reasons why this situation is as it is please see the following:
 * https://www.logius.nl/ondersteuning/pkioverheid/browserondersteuning-pkioverheid/
 * https://cert.pkioverheid.nl/
 * https://zoek.officielebekendmakingen.nl/stcrt-2008-1885.html
@@ -53,7 +53,7 @@ In the packaged zip, there is a directory called "database", which contains scri
 
 {{{CREATE USER flamingo4 WITH PASSWORD 'secret' CREATEDB;}}}
 
-2. Login with that created user to make sure all objects created are owned by this user. You can do this by using 
+2. Login with that created user to make sure all objects created are owned by this user. You can do this by using
 
 {{{SET SESSION AUTHORIZATION flamingo4;}}}
 
@@ -89,7 +89,7 @@ For more details see:
 * For postgres: [[UsePostgreSQL]]
 * For MS SQL server: [[UseMSSQL]]
 
-=== 3. Prepare Tomcat === 
+=== 3. Prepare Tomcat ===
 Download the dependency jars needed in tomcat: [[Deps | http://files.b3p.nl/flamingo/deps.zip]]
 
 1. In the 'unzipped deps' you'll find 2 .jar files in: debs/lib/ Copy all files to the tomcat 'lib' folder (for example: /usr/share/tomcat6/lib/)
@@ -100,7 +100,7 @@ Download the dependency jars needed in tomcat: [[Deps | http://files.b3p.nl/flam
 **For Postgres**
 
 {{{
-   <Resource 
+   <Resource
 	name="jdbc/geo_viewer"
 	auth="Container"
 	type="javax.sql.DataSource"
@@ -118,20 +118,20 @@ Download the dependency jars needed in tomcat: [[Deps | http://files.b3p.nl/flam
 **For Oracle**
 
 {{{
-<Resource 
-	name="jdbc/geo_viewer" 
-	auth="Container" 
-	type="javax.sql.DataSource" 
-	username="flamingo"  
-	password="secret" 
+<Resource
+	name="jdbc/geo_viewer"
+	auth="Container"
+	type="javax.sql.DataSource"
+	username="flamingo"
+	password="secret"
 	driverClassName="oracle.jdbc.OracleDriver"
 	url="jdbc:oracle:thin:@serverl:1526/PNBT"
-	maxActive="100" 
+	maxActive="100"
 	validationQuery="select 1 from dual"
-	timeBetweenEvictionRunsMillis="30000" 
+	timeBetweenEvictionRunsMillis="30000"
 	minEvictableIdleTimeMillis="5000"
 />
-}}} 
+}}}
 
 **For MSSQL
 
