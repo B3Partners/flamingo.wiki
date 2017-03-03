@@ -15,7 +15,7 @@
 * [[Release]] How to make a release
 * [[Developer corner]]
 * [[Service Usage Matrix]]
-
+* [[WMTS support]]
 == User guides ==
 
 In the viewer-admin application click on the question mark item to open the manual. Additional guides are listed here:
