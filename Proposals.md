@@ -8,6 +8,7 @@ Here you can find proposals to vote for:
 6. [[Motherapplication updates mashup components|Rfc6:Motherapplication-updates-mashup-components]]
 7. [[improve access to help in viewer-admin]]
 8. [[Implement new OpenLayers|Rfc7:Implement-OpenLayers3]]
+9. [[Implement wmts |Rfc8:Implement-wmts]]
 
 
 
