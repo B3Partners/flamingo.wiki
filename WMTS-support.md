@@ -6,8 +6,9 @@ The user will only see the layers. These can be used in the same way as any othe
 
 The viewer will be be expanded to use WMTS services, just like any other service.
 
-# Technical design
 Implementation of support for WMTS services is done by following the WMTS specification 1.0.0.
+
+# Technical design
 
 We've chosen to parse the capabilities file, instead of letting the user fill in the values for a service manually (like with the TMS protocol).
 
