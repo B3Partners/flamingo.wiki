@@ -26,3 +26,5 @@ The WMTS specification states the use of matrices, to define zoomlevels, and the
 At the moment, flamingo only supports the dutch projection system. Even though it saves all the other matrixsets, it only uses the matrixset of the dutch system. The filtering of this, is done by the viewer, when creating the tiling layer.
 
 ## Layers
+The information from the Layer node, are the name (Identifier), title, image extension (Format), styles and the corresponding TileMatrix (via the TileMatrixSetLink nodes).
+Please note, that the TileMatrixSetLink is only used to look up the corresponding TileMatrix. Any redefinition of the TileMatrix  (ie. a different bounding box per zoomlevel) is not supported. 
