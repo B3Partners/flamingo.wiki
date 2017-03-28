@@ -27,8 +27,9 @@ The procedure for a stable release is:
 When blocking issues are found after a stable release, a bugfix release will be made.
 
 # Version numbers
-<MainVersion>.<Stable>.<Minor>[.<bugfix>]
-MainVersion: Only increases with _very_ large changes. 
-Stable: Increases with every stable release
-Minor: Increases with every development/master release. Resets every stable release
-Bugfix: Only shown in stable release version. Increases when there is a bugfix release unto the stable release. Resets every new stable release.
+`<MainVersion>.<Stable>.<Minor>[.<bugfix>]`
+
+**MainVersion**: Only increases with _very_ large changes.  
+**Stable**: Increases with every stable release  
+**Minor**: Increases with every development/master release. Resets every stable release  
+**Bugfix**: Only shown in stable release version. Increases when there is a bugfix release unto the stable release. Resets every new stable release.  
