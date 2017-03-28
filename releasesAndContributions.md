@@ -14,3 +14,21 @@ Feature- and bugfixbranches must not be removed after merging into master. Only 
 # Release
 Two times per year, B3Partners will release a stable version of flamingo. This release will be thoroughly tested, and only after all tests pass, it will be released.
 The master/development version - which until now was released almost montly - will be released upon request, or when a developer will feel like it.
+
+The procedure for a stable release is:
+1. Determine features/bugs to be included in the release
+2. Featurefreeze at T - 14 days
+3. Testing of pre release from T - 14 to T - 10
+4. Bugfixes from T - 9 to T - 5
+6. Test the bugfixes from T - 4 to T -3
+7. Last bugfixing
+8. Release!
+
+When blocking issues are found after a stable release, a bugfix release will be made.
+
+# Version numbers
+<MainVersion>.<Stable>.<Minor>[.<bugfix>]
+MainVersion: Only increases with _very_ large changes. 
+Stable: Increases with every stable release
+Minor: Increases with every development/master release. Resets every stable release
+Bugfix: Only shown in stable release version. Increases when there is a bugfix release unto the stable release. Resets every new stable release.
