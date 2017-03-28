@@ -9,7 +9,7 @@ There are 2 main branches:
 1. master: this is not guaranteed to be stable, but has the most up-to-date features
 1. stable: this is guaranteed to be stable, but it's not cutting edge
 
-Feature- and bugfixbranches can not be removed after merging into master. Only after being merged into stable, a feature- of bugfixbranche can be removed.
+Feature- and bugfixbranches must not be removed after merging into master. Only after being merged into stable, a feature- of bugfixbranche can be removed.
 
 # Release
 Two times per year, B3Partners will release a stable version of flamingo. This release will be thoroughly tested, and only after all tests pass, it will be released.
