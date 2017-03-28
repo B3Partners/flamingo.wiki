@@ -1,3 +1,5 @@
+**Sinds versie 4.8.0 heeft Flamingo ondersteuning voor WMTS, onderstaande informatie is alleen voor oudere versies.**
+
 PDOK heeft niet de TMS urls gepubliceerd (wel de WMTS), maar TMS lagen zijn wel beschikbaar in de PDOK viewer dus die kunnen we ook in Flamingo gebruiken. De volgende urls zijn beschikbaar
 
  - http://geodata.nationaalgeoregister.nl/tms/1.0.0/bgtachtergrond@EPSG:28992:16@png8
