@@ -15,6 +15,8 @@ Feature- and bugfixbranches must not be removed after merging into master. Only 
 Two times per year, B3Partners will release a stable version of flamingo. This release will be thoroughly tested, and only after all tests pass, it will be released.
 The master/development version - which until now was released almost montly - will be released upon request, or when a developer will feel like it.
 
+It's good to note that new features will only appear in the stable release **two times a year**.
+
 The procedure for a stable release is:
 1. Determine features/bugs to be included in the release
 2. Featurefreeze at T - 14 days
