@@ -28,7 +28,7 @@ Install:
  ** Oracle (10g or newer)
  ** MSSQL (2000 or higher)
 
-**Note**: if you plan on using TLS secured services that use a signing party that is not recognized by the Java runtime (such as any service signed with a [PKIOverheid Certificaten|https://cert.pkioverheid.nl/cert-pkioverheid-nl.htm]] provided by Logius for example PDOK https services) now would be a good time to install the required siging certificate. If you don't you may run into error with messages like: {{{javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target}}}
+**Note**: if you plan on using TLS secured services that use a signing party that is not recognized by the Java runtime (such as any service signed with a [[PKIOverheid Certificaten|https://cert.pkioverheid.nl/cert-pkioverheid-nl.htm]] provided by Logius for example PDOK https services) now would be a good time to install the required siging certificate. If you don't you may run into error with messages like: {{{javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target}}}
 
 Example commands to retrieve the certificate and install it in the store are show below.
 ```
