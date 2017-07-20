@@ -32,7 +32,7 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[ Geoserver tutorial | http://source.b3partners.nl/Flamingo4/Documentation/prvGLD_GeoServer_v1.docx ]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Geoserver handleiding (detailed) | http://source.b3partners.nl/Geoserver/Geoserver handleiding services, bronnen, lagen en stijlen.pdf]] (dutch): Made by B3Partners
 * [[Geoserver handleiding SLD's | http://source.b3partners.nl/Geoserver/Geoserver handleiding SLD's.pdf]] (dutch): Made by B3Partners
-* [[SLD's hulpmiddelen| http://source.b3partners.nl/Geoserver/Hulpmiddelen SLD.pdf]] (dutch): Made by B3Partners
+* [[SLD reference sheet| http://source.b3partners.nl/Geoserver/Hulpmiddelen SLD.pdf]] (dutch): Made by B3Partners
 * [[Applicatie tutorial | http://source.b3partners.nl/Flamingo4/Documentation/prvGLD_Flamingo_nieuwe_Webmap_v1.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[FME2PostGIS tutorial | http://source.b3partners.nl/Flamingo4/Documentation/prvGLD_FME2postgis.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
 * [[Hoe om te gaan met een schemaupdate in DB|http://source.b3partners.nl/Flamingo4/Documentation/prvGLD_Flamingo_FC_vervangen_in_postgis_met_gewijzigd_schema.docx]] (Dutch): Made by Jaap van Boheemen of Province of Gelderland
