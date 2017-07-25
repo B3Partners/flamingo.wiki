@@ -45,6 +45,7 @@ In the viewer-admin application click on the question mark item to open the manu
 * [[HTTPS required while using geolocation in Chrome 50 | HTTPS-required-while-using-geolocation-in-Chrome-50]]
 * [[How to configure the overview (overzichtskaart) component in Flamingo4 | http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Flamingo4 Overzichtskaart.pdf]] (dutch): Made by B3Partners
 * [[How to configure the LayerSwitch component in Flamingo4 | http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Flamingo4 LayerSwitch.pdf]] (dutch): Made by B3Partners
+* [[How to configure Simple Filter component in Flamingo4 | http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Flamingo4 Simple Filter.pdf]] (dutch): Made by B3Partners
 * [[Flamingo4 Applicatiebeheer handleiding| http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Flamingo4 applicatiebeheer.pdf]] (dutch): Made by B3Partners
 * [[Flamingo4 Beheer toegang handleiding| http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Flamingo4 Beheer toegang.pdf]] (dutch): Made by B3Partners
 * [[Flamingo4 Gegevensbeheer handleiding| http://source.b3partners.nl/Flamingo4/Documentation/Handleiding Flamingo4 gegevensregister.pdf]] (dutch): Made by B3Partners
