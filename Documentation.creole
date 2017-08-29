@@ -1,6 +1,7 @@
 == Documentation ==
 * [[Data directory | Data-directory ]]
 * [[Installation documentation | Install]]
+* [[Use LDAP/AD for authentication | ldap]]
 * [[Update documentation | Update]]
 * [[HowtoStandaloneViewer]]
 * [[UsePostgreSQL]] Setting up a PostgreSQL database with example data
