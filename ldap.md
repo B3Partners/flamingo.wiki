@@ -47,6 +47,8 @@ Soms kan/moet aangegeven worden dat alleen binnen een bepaalde groep gezocht moe
 Via de context van een tomcat applicatie kan ingeregeld worden hoe bij inloggen opgezocht moet worden of de gebruiker het juiste wachtwoord invuld en welke rollen bij zijn inlog horen.
 Het volgende xml-blok moet worden toegevoegd:
 
+![LDAP configuratie](http://files.b3p.nl/flamingo/LDAP.png)
+
 
 ### Authenticatie
 Eerst gaat de gebruiker zich authenticeren. Dit wil zeggen zijn gebruikersnaam en wachtwoord invullen om te bewijzen dat hij is wie hij zegt dat hij is. Daarvoor zijn de volgende regels van de context van belang.
