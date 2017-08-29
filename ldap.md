@@ -25,7 +25,7 @@ Het record dat Jaap definieert kan er als volgt uitzien:
 * ou: medewerkers
 * dc: b3p
 * dc: nl
-* emailNickname: jaap@b3p.nl
+* emailNickname: jaap@domain.com
 * memberOf: beheerder
 
 Via LDAP kunnen ook rollen gedefinieerd worden. Feitelijk is dit ook een record en kan er als volgt uitzien:
@@ -56,7 +56,7 @@ Eerst gaat de gebruiker zich authenticeren. Dit wil zeggen zijn gebruikersnaam e
 
 [B] geeft aan hoe medewerkers gevonden moeten worden in de LDAP. Userbase geeft aan in welk deel van de hiërarchie gezocht moet worden. userSubtree geeft aan dat ook nog diepere niveaus moeten worden doorzocht. Het kan zijn dat er nog subgroepen (ou) bestaan van de medewerkers, bv per afdeling. True betekent subgroepen ook doorzoeken.
 
-UserSearch heeft aan wat de gebruiker moet intypen bij gebruikersnaam in het inlogscherm. In het voorbeeld staat emailNickname. Dit betekent dat in het record van de gebruiker een attribuut staat met die naam (wel controleren, want dit is per LDAP anders). We gaan er van uit dat als het attribuut bestaat hier het emailadres van de gebruiker is ingevuld. De gebruiker moet dan met zijn emailadres inloggen. Als hier ipv  emailNickname cn had gestaan dan moet Jaap niet met jaap@b3p.nl inloggen maar met jaap, zijn common name.
+UserSearch heeft aan wat de gebruiker moet intypen bij gebruikersnaam in het inlogscherm. In het voorbeeld staat emailNickname. Dit betekent dat in het record van de gebruiker een attribuut staat met die naam (wel controleren, want dit is per LDAP anders). We gaan er van uit dat als het attribuut bestaat hier het emailadres van de gebruiker is ingevuld. De gebruiker moet dan met zijn emailadres inloggen. Als hier ipv  emailNickname cn had gestaan dan moet Jaap niet met jaap@domain.com inloggen maar met jaap, zijn common name.
 Op deze manier wordt een gebruiker geauthenticeerd.
 
 Let op: als inloggen met de verkeerde gebruikersnaam en wachtwoord resulteert in een NullPointerException in JNDIRealm.getUser, kan het beste de Tomcat versie geupdatet worden; dit is een bug in o.a. Tomcat 7.0.57 en 8.0.15.
