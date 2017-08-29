@@ -73,13 +73,13 @@ Na authenticatie volgt autorisatie. Er wordt vastgesteld welke rollen de gebruik
 Als je Jaap nu zou inloggen en je vraagt op welke rollen hij heeft dan krijg je het volgende resultaat:
 * beheerder (via [1])
 * beheerder (via [2])
-* gebruiker (via [3])
+* ExtendedUser (via [3])
 Alle rollen uit [1], [2] en [3] worden bij elkaar opgeteld.
 
 Bij de configuratie moet wel rekening worden gehouden dat meestal bij het definiëren van een memberOf attribuut van een gebruiker bij [1] wordt afgedwongen om de volledige DN te gebruiken. In dat geval zal het rollen lijstje er als volgt uitzien:
 * cn=beheerder,ou=rollen,dc=b3p,dc=nl (via [1])
 * beheerder (via [2])
-* gebruiker (via [3])
+* ExtendedUser (via [3])
 Via [1] en [2] komt dus de zelfde rol binnen, maar de schrijfwijze is anders. Dit heeft consequenties voor de configuratie later.
 
 
