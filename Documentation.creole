@@ -8,7 +8,6 @@
 * [[UseMSSQL]] Setting up a MS SQL Server database with example data]
 * [[Use-solr-for-searching]] Setting up a Solr Server for indexed search and autosuggest
 * [[Use-3rd-party-components]] Configure Flamingo to use 3rd party components
-
 * [[JSDoc]] Generate JavaScript documentation with JSDoc tags
 * [[SimpleConfigConvertor]] convert config xml from 3.x to 4.x
 * [[Release]] How to make a release
