@@ -11,6 +11,20 @@ There are 2 main branches:
 
 Feature- and bugfixbranches must not be removed after merging into master. Only after being merged into stable, a feature- of bugfixbranche can be removed.
 
+## Naming scheme
+We release community releases from the master branch.  
+For a stable release, we make a separate branch. For example, current master is version 5.1.5. To make the stable release:
+1. Make branch 5.2.x from master. This will be the base branch for this stable release.
+2. Make a release candidate: 5.2.0-rc1. We will test this RC.
+3. Fix all found bugs from rc1 and make pull request against 5.2.x *and* master
+4. Merge all PR's against 5.2.x (*not* master, as these are unconfirmed fixes)
+5. Make a second release candidate: 5.2.0-rc2
+6. Test this release (everything works now: yay!)
+7. Release 5.2.0
+8. Merge all PR's against master
+
+One month after the stable release, a community release is done, and master will now be on version 5.3.0-SNAPSHOT
+ 
 # Release
 Two times per year, B3Partners will release a stable version of flamingo. This release will be thoroughly tested, and only after all tests pass, it will be released.
 The master/development version - which until now was released almost montly - will be released upon request, or when a developer will feel like it.
@@ -20,7 +34,7 @@ It's good to note that new features will only appear in the stable release **two
 The procedure for a stable release is:
 1. Determine features/bugs to be included in the release
 2. Featurefreeze at T - 14 days
-3. Testing of pre release from T - 14 to T - 10
+3. Testing of release candidate from T - 14 to T - 10
 4. Bugfixes from T - 9 to T - 5
 6. Test the bugfixes from T - 4 to T -3
 7. Last bugfixing
