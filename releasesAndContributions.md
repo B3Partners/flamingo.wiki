@@ -9,11 +9,12 @@ There are 2 main branches:
 1. master: this is not guaranteed to be stable, but has the most up-to-date features
 1. stable: this is guaranteed to be stable, but it's not cutting edge
 
-Feature- and bugfixbranches must not be removed after merging into master. Only after being merged into stable, a feature- of bugfixbranche can be removed.
+When making a bugfix, you can port it back to the current stable branch. To do this, make the PR also against the stable branch.
 
 ## Naming scheme
 We release community releases from the master branch.  
 For a stable release, we make a separate branch. For example, current master is version 5.1.5. To make the stable release:
+0. 'Feature freeze' one week before release train: check to see if people are going to add new/untested features in the next week
 1. Make branch 5.2.x from master. This will be the base branch for this stable release.
 2. Make a release candidate: 5.2.0-rc1. We will test this RC.
 3. Fix all found bugs from rc1 and make pull request against 5.2.x *and* master
@@ -22,8 +23,9 @@ For a stable release, we make a separate branch. For example, current master is 
 6. Test this release (everything works now: yay!)
 7. Release 5.2.0
 8. Merge all PR's against master
+9. Make master 5.3.0-SNAPSHOT
 
-One month after the stable release, a community release is done, and master will now be on version 5.3.0-SNAPSHOT
+
  
 # Release
 Two times per year, B3Partners will release a stable version of flamingo. This release will be thoroughly tested, and only after all tests pass, it will be released.
@@ -40,7 +42,7 @@ The procedure for a stable release is:
 7. Last bugfixing
 8. Release!
 
-When blocking issues are found after a stable release, a bugfix release will be made.
+When blocking issues are found after a stable release, a bugfix release will be made against the current stable branch (which will be ported back to master of course). There is only one stable branch at any given time.
 
 # Version numbers
 `<MainVersion>.<Minor>.<Sub>`
