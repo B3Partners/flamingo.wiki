@@ -32,5 +32,5 @@ When blocking issues are found after a stable release, a bugfix release will be 
 `<MainVersion>.<Minor>.<Sub>`
 
 **MainVersion**: Only increases with _very_ large changes.  
-**Minor**: This will be even numbered for stable versions, and odd numbered for development versions.
+**Minor**: This will be even numbered for stable versions, and odd numbered for development versions.  
 **Sub**: Will be increased every subrelease.
