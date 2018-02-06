@@ -42,7 +42,8 @@ The procedure for a stable release is:
 7. Last bugfixing
 8. Release!
 
-When blocking issues are found after a stable release, a bugfix release will be made against the current stable branch (which will be ported back to master of course). There is only one stable branch at any given time.
+When blocking issues are found after a stable release, a bugfix release will be made against the current stable branch (which will be ported back to master of course). In the example under ''Naming scheme'', this version will be 5.2.1.  
+There is only one stable branch at any given time.
 
 # Version numbers
 `<MainVersion>.<Minor>.<Sub>`
