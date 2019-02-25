@@ -1,13 +1,10 @@
-**MS SQL Server is currently not supported**
-
 == SQL Server ==
 1. Create a user (for example: flamingo)
 
 2. Create a database owned by this user (for example, also named flamingo)
 
-3. 
 == Tomcat ==
-4. Make sure you copy the sqljdbc4.jar to the <!TomcatDir>/lib dir
+4. Make sure you copy the sqljdbc7.jar to the <!TomcatDir>/lib dir
 
 5. Setup the JNDI data source in the `GlobalNamingResources` in Tomcat server.xml as follows
 
