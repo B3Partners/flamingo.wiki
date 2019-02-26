@@ -24,7 +24,8 @@
 
 //Make sure to add the `<Resource>` element as child of the already existing `<GlobalNamingResources>` element.//
 
-**Note** only Microsoft SQL Server 2017 (major: 14) with Microsoft JDBC Driver 7.0 for SQL Server (major : 7) is supported
+**Note** only Microsoft SQL Server 2017 (major: 14) with Microsoft JDBC Driver 7.0 (or newer) for SQL Server (major : 7) is supported, these will show up in the log file as below:
+
 {{{
 Database ->
        name : Microsoft SQL Server
