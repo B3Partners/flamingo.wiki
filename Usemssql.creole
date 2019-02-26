@@ -23,3 +23,17 @@
 }}}
 
 //Make sure to add the `<Resource>` element as child of the already existing `<GlobalNamingResources>` element.//
+
+**Note** only Microsoft SQL Server 2017 (major: 14) with Microsoft JDBC Driver 7.0 for SQL Server (major : 7) is supported
+{{{
+Database ->
+       name : Microsoft SQL Server
+    version : 14.00.3048
+      major : 14
+      minor : 0
+Driver ->
+       name : Microsoft JDBC Driver 7.0 for SQL Server
+    version : 7.0.0.0
+      major : 7
+      minor : 0
+}}}
