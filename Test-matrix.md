@@ -14,7 +14,7 @@ Test coverage is measured using [CodeCov](https://codecov.io/gh/flamingo-geocms/
 |PostgreSQL 9.6     |Ubuntu       |Ubuntu        |Travis-CI |☐ |☑ |☑ |Tomcat 7 |☐ |Open JDK 8   |
 |PostgreSQL 9.6     |Ubuntu       |Ubuntu        |Travis-CI |☐ |☑ |☑ |Tomcat 7 |☐ |Oracle JDK 8 |
 |MS SQL Server 2017 |Windows 2016 |Windows 2016  |AppVeyor  |☐ |☑ |☑ |Tomcat 7 |☐ |Oracle JDK 8 |
-|HSQLDB             |Ubuntu/Windows |Oracle linux|all       |☑ |☐ |☐ |         |☐ |Oracle JDK 8 |
+|HSQLDB             |Ubuntu/Windows            || all       |☑ |☐ |☐ |         |☐ |Oracle and Open JDK 8 |
 
 This page may go out-of-date; the actual matrix can be distilled using the following files in the source:
 - `Jenkinsfile`
