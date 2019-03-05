@@ -1,6 +1,6 @@
 JSON metadata describing components for viewer and viewer-admin webapps
 
-###Parameters:
+### Parameters:
 
 `className`: The component's classname
 
