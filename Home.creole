@@ -15,7 +15,7 @@ Here are some useful links:
 ===Developing ===
 *[[releasesAndContributions]]
 *[[Developer corner]] has general notes for developers
-*[[Buildfromsource|Building from source]]
+*[[Building from source|Buildfromsource]]
 *read [[war overlay]], [[components.json layout]] and [[ExtendingComponents]] to get started extending Flamingo
 *[[Print templates]]
 *[[Test matrix]] describes the current -automated- unit and integration testing
