@@ -11,6 +11,10 @@ Here are some useful links:
 *[[Mailing lists | MailingLists]]
 *[[About Flamingo 4|About]]
 *[[Code of Conduct | http://files.b3p.nl/flamingo/Huishoudelijk%20Reglement%20Flamingo%20Community.pdf]]
+
+===Developing ===
+*[[Test matrix]]
+
 === Future development ===
 
 *[[Roadmap | http://github.com/flamingo-geocms/flamingo/issues/milestones]]
