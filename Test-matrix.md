@@ -19,15 +19,16 @@ Test coverage is measured using both [CodeCov](https://codecov.io/gh/flamingo-ge
 |HSQLDB             |Ubuntu & Windows           || all      |☑|☐|☐|         |☐|Oracle & Open JDK 8 |
 
 This page may go out-of-date; the actual matrix can be distilled using the following files in the source:
-- `Jenkinsfile` which runs on [Jenkins](http://192.168.1.57:8080/job/Flamingo) (_note that this is a private instance, not available on the internet_)
-- `.travis.yml` which runs on [Travis-CI](https://travis-ci.org/flamingo-geocms/flamingo)
-- `appveyor.yml` which runs on [AppVeyor](https://ci.appveyor.com/project/mtoonen/flamingo-e1jns)
+- `[Jenkinsfile](https://github.com/flamingo-geocms/flamingo/blob/master/Jenkinsfile)` which runs on [Jenkins](http://192.168.1.57:8080/job/Flamingo) (_note that this is a private instance, not available on the internet_)
+- `[.travis.yml](https://github.com/flamingo-geocms/flamingo/blob/master/.travis.yml)` which runs on [Travis-CI](https://travis-ci.org/flamingo-geocms/flamingo)
+- `[appveyor.yml](https://github.com/flamingo-geocms/flamingo/blob/master/appveyor.yml)` which runs on [AppVeyor](https://ci.appveyor.com/project/mtoonen/flamingo-e1jns)
 
 ## future plans
 Some things we need to add/expand on:
 - expand the set of tested databases and versions
 - run integration tests on Tomcat 9 (as well as Tomcat 7), see: [#1365](https://github.com/flamingo-geocms/flamingo/issues/1365)
 - start testing on Java 11, see: [#1366](https://github.com/flamingo-geocms/flamingo/issues/1366)
-- execute unit tests against deployment databases (not just HSQLDB), this should probably take place in [TestUtil#setUp()](https://github.com/flamingo-geocms/flamingo/blob/277cfd16e5960393afb89f290018d1d4439742d0/viewer-config-persistence/src/test/java/nl/b3p/viewer/util/TestUtil.java#L74-L100)
+- execute unit tests against deployment databases (not just HSQLDB), this requires changes in [TestUtil#setUp()](https://github.com/flamingo-geocms/flamingo/blob/277cfd16e5960393afb89f290018d1d4439742d0/viewer-config-persistence/src/test/java/nl/b3p/viewer/util/TestUtil.java#L74-L100)
 - integration testing of the various ActionBean interfaces
+- integration or unit testing of the GUI
 - ...
