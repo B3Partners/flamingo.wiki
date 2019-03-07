@@ -6,6 +6,7 @@
 
 - A PostgreSQL database to use as the Flamingo configuration schema
 - An Oracle database to use as the Flamingo configuration schema
+- A SQL Server 2017 database to use as the Flamingo configuration schema
 - Flamingo-MC installed on a test server
 - A Postgis datasource, it is important that the dataset provides
   for the possibility to create joins and relates in Flamingo. Make sure
