@@ -44,7 +44,7 @@ More information at:  https://docs.microsoft.com/nl-nl/sql/linux/sql-server-linu
 To get a shell in the container use `docker exec -it sql2017 "bash"` which will then allow you to do `/opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'Password12!' -d "flamingo4"`
 
 ### install sqlcmd / commandline
-You can use apt to install sqlcmd locally:
+You can use apt to install sqlcmd locally (on eg ubuntu xenial / 16.04):
 ```shell
 curl https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
 curl https://packages.microsoft.com/config/ubuntu/16.04/prod.list | sudo tee /etc/apt/sources.list.d/msprod.list
