@@ -19,6 +19,7 @@ Here are some useful links:
 *read [[war overlay]], [[components.json layout]] and [[ExtendingComponents]] to get started extending Flamingo
 *[[Print templates]]
 *[[Test matrix]] describes the current -automated- unit and integration testing
+*[[Creating a pluggable audit logger]]
 
 === Future development ===
 
