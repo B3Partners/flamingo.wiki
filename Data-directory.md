@@ -24,7 +24,7 @@ ii:
 iii:
 Under <Host> add the following:
 >       <Context path="/viewer">
->            <Parameter name="flamingo.data.dir value="/opt/flamingo_data" override="false"/>
+>            <Parameter name="flamingo.data.dir" value="/opt/flamingo_data" override="false"/>
 >       </Context>
 
 Documentation on how to set the data directory comes from the [[Geoserver documentation | http://docs.geoserver.org/stable/en/user/datadirectory/data-dir-setting.html ]]. 
