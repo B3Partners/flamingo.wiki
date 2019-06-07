@@ -5,9 +5,9 @@ You have configured some layers/components with extra rights and want to have a 
 3. Go to "edit source" (bron aanpassen)
 4. Copy-paste the following code at the desired place:
 
-`
-    <span id="loginInfo">Niet ingelogd</span>
-    <a href="#" id="loginLink" onclick="login()">Inloggen</a>
-`
+```
+<span id="loginInfo">Niet ingelogd</span>
+<a href="#" id="loginLink" onclick="login()">Inloggen</a>
+```
 
 5. Done.
