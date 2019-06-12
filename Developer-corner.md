@@ -31,7 +31,7 @@ docker run -e 'ACCEPT_EULA=Y' -e 'MSSQL_SA_PASSWORD=Password12!' -p 1433:1433 --
 This will create a docker instance of `mssql-server-linux` named `sql2017` with superuser `sa` and password `Password12!` listening at `localhost:1433`. 
 If you add the `--rm` flag the container will be deleted after stopping, nice to have for clean starts:
 ```shell
-docker run -e 'ACCEPT_EULA=Y' -e 'MSSQL_SA_PASSWORD=Password12!' -p 1433:1433 --name sql2017 -h sql2017 -d microsoft/mssql-server-linux:2017-latest
+docker run -e 'ACCEPT_EULA=Y' -e 'MSSQL_SA_PASSWORD=Password12!' -p 1433:1433 --name sql2017 --rm -h sql2017 -d microsoft/mssql-server-linux:2017-latest
 
 ```
 
@@ -54,5 +54,5 @@ sudo apt-get install mssql-tools unixodbc-dev
 See: https://docs.microsoft.com/nl-nl/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-linux-2017#tools
 
 ### create a database
-sqlcmd -S localhost,1433 -U SA -P 'Password12!' -Q "CREATE DATABASE flamingo4" -d "master"
+`sqlcmd -S localhost,1433 -U SA -P 'Password12!' -Q "CREATE DATABASE flamingo4" -d "master"`
 
