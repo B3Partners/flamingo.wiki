@@ -1,5 +1,5 @@
 === Download and Install ===
-To get started with Flamingo 4 download the binaries and follow the [/wiki/Install installation documentation]. The releases can be found here: [[Releases|http://github.com/flamingo-geocms/flamingo/releases]]
+To get started with Flamingo download the binaries and follow the [/wiki/Install installation documentation]. The releases can be found here: [[Releases|http://github.com/flamingo-geocms/flamingo/releases]]
 
 (Older versions can be found here: http://svn.flamingo-mc.org/trac/wiki/Download|Archive)
 
