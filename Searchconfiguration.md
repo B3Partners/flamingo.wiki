@@ -10,7 +10,7 @@ When using the pdok search engine, there are a couple of possibilities to config
 
 ## Limit to a municipality
 In the configuration, add a filter with the municipality name:
-For example, to only search through the municipality of Vlaardingen, the optional filter must be: "AND Vlaardingen".
+For example, to only search through the municipality of Vlaardingen, the optional filter must be: "Vlaardingen".
 
 ## Search postal codes
 There are a couple of types available:
@@ -20,9 +20,9 @@ There are a couple of types available:
 * gemeente
 * weg
 
-when adding "and type:postcode" you limit the searchresult to only show postal codes.
+when adding "type:postcode" you limit the searchresult to only show postal codes.
 
-These filters can be combined: "AND Vlaardingen AND type:postcode" creates a search configuration where there are only results from the municipality of Vlaardingen, and you can only search through the postal codes (it will show streets etc. though).
+These filters can be combined: "Vlaardingen AND type:postcode" creates a search configuration where there are only results from the municipality of Vlaardingen, and you can only search through the postal codes (it will show streets etc. though).
 
 # Solr Configuration
 ToDo
