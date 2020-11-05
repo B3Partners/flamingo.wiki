@@ -21,14 +21,14 @@ The release contains:
 
 === 1. Install Java,Tomcat and a database ===
 Install:
-* Java (JDK 1.8 or newer LTS version)
+* Java (JDK 1.8 or 11 - a LTS version)
 * Tomcat (7 or newer): [[Docs|http://tomcat.apache.org/tomcat-7.0-doc/setup.html]]
 * A database, currently supported
- ** Postgres (9.4 or newer) [[Docs|https://wiki.postgresql.org/wiki/Detailed_installation_guides]]
- ** Oracle (11g or newer)
+ ** Postgres (9.6 or newer) [[Docs|https://wiki.postgresql.org/wiki/Detailed_installation_guides]]
+ ** Oracle (12.2 or newer)
  ** MSSQL (2017 or higher)
 
-**Note**: if you plan on using TLS secured services that use a signing party that is not recognized by the Java runtime (such as any service signed with a [[PKIOverheid Certificaten|https://cert.pkioverheid.nl/cert-pkioverheid-nl.htm]] provided by Logius for example PDOK https services) now would be a good time to install the required siging certificate. If you don't you may run into error with messages like: {{{javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target}}}
+**Note**: if you plan on using TLS secured services that use a signing party that is not recognised by the Java runtime (such as any service signed with a [[PKIOverheid Certificaten|https://cert.pkioverheid.nl/cert-pkioverheid-nl.htm]] provided by Logius for example PDOK https services) now would be a good time to install the required signing certificates. If you don't you may run into error with messages like: {{{javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target}}}
 
 Example commands to retrieve the certificate and install it in the store are show below.
 
