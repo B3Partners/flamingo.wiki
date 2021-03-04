@@ -23,6 +23,6 @@ Here are some useful links:
 
 === Future development ===
 
-*[[Roadmap | http://github.com/flamingo-geocms/flamingo/issues/milestones]]
+*[[Roadmap | https://github.com/B3Partners/tailormap/milestones]]
 *[[Proposals |Proposals]]
-* [[Releases and contributions | releasesAndContributions]]
+*[[Releases and contributions | releasesAndContributions]]
